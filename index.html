@@ -1,0 +1,2046 @@
+```html
+<!-- Repository: trip-9x4k7m | Christmas Walk Guide (GitHub Pages 限定公開用) -->
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+  <meta name="googlebot" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Christmas Walk Guide</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      min-height: 100%;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+      color: #f8fafc;
+      background: linear-gradient(180deg, #030712 0%, #0b1936 45%, #18325e 100%);
+      background-attachment: fixed;
+      line-height: 1.5;
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Background Night Sky Decorations (pointer-events: none) */
+    .sky-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .moon {
+      position: absolute;
+      top: 18px;
+      right: 22px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      box-shadow: -10px 6px 0 2px #fde68a;
+      opacity: 0.72;
+      filter: drop-shadow(0 0 10px rgba(253, 230, 138, 0.55));
+    }
+    .star {
+      position: absolute;
+      background: #fef9c3;
+      border-radius: 50%;
+      animation: twinkle 3.2s infinite ease-in-out;
+    }
+    .s1 { width: 2px; height: 2px; top: 8%; left: 12%; animation-delay: 0s; }
+    .s2 { width: 3px; height: 3px; top: 14%; left: 36%; animation-delay: 0.8s; }
+    .s3 { width: 2px; height: 2px; top: 6%; left: 64%; animation-delay: 1.5s; }
+    .s4 { width: 3px; height: 3px; top: 22%; left: 82%; animation-delay: 0.4s; }
+    .s5 { width: 2px; height: 2px; top: 30%; left: 18%; animation-delay: 2.1s; }
+    .s6 { width: 2px; height: 2px; top: 38%; left: 90%; animation-delay: 1.1s; }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.25; transform: scale(0.9); }
+      50% { opacity: 1; transform: scale(1.25); }
+    }
+    .snow-flake {
+      position: absolute;
+      top: -12px;
+      width: 5px;
+      height: 5px;
+      background: rgba(255, 255, 255, 0.75);
+      border-radius: 50%;
+      animation: snowfall linear infinite;
+    }
+    .sf1 { left: 8%; width: 4px; height: 4px; animation-duration: 11s; animation-delay: 0s; }
+    .sf2 { left: 24%; width: 5px; height: 5px; animation-duration: 14s; animation-delay: 2s; }
+    .sf3 { left: 42%; width: 3px; height: 3px; animation-duration: 10s; animation-delay: 4s; }
+    .sf4 { left: 61%; width: 5px; height: 5px; animation-duration: 13s; animation-delay: 1s; }
+    .sf5 { left: 78%; width: 4px; height: 4px; animation-duration: 12s; animation-delay: 3s; }
+    .sf6 { left: 92%; width: 3px; height: 3px; animation-duration: 15s; animation-delay: 5s; }
+    @keyframes snowfall {
+      0% { transform: translateY(-10px) translateX(0); opacity: 0; }
+      15% { opacity: 0.8; }
+      85% { opacity: 0.7; }
+      100% { transform: translateY(105vh) translateX(18px); opacity: 0; }
+    }
+    .bottom-hills {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 110px;
+      pointer-events: none;
+    }
+
+    /* Main App Container */
+    .app-wrap {
+      position: relative;
+      z-index: 5;
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 12px 12px 28px;
+    }
+
+    /* Header Banner */
+    .hero-banner {
+      background: linear-gradient(135deg, #0c271d 0%, #0a1a2f 100%);
+      border: 2px solid #c9a646;
+      border-radius: 18px;
+      padding: 14px 12px 14px;
+      text-align: center;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      margin-bottom: 12px;
+    }
+    .fairy-lights {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      margin-bottom: 10px;
+      padding: 0 10px;
+    }
+    .bulb {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+    .b-gold { background: #fde047; box-shadow: 0 0 8px #fde047; }
+    .b-red { background: #fb7185; box-shadow: 0 0 8px #fb7185; }
+    .b-green { background: #4ade80; box-shadow: 0 0 8px #4ade80; }
+    .b-blue { background: #60a5fa; box-shadow: 0 0 8px #60a5fa; }
+    .hero-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #fffdf7;
+      letter-spacing: 0.02em;
+      margin-bottom: 12px;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+    }
+    .hero-actions {
+      display: flex;
+      gap: 8px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .hero-btn {
+      flex: 1 1 44%;
+      min-width: 140px;
+      border-radius: 999px;
+      padding: 8px 10px;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+      border: 1.5px solid #e5c158;
+      color: #fffdf7;
+      touch-action: manipulation;
+      transition: transform 0.12s ease;
+    }
+    .hero-btn:active { transform: scale(0.97); }
+    .hero-btn-disney { background: linear-gradient(135deg, #154730 0%, #1e6344 100%); }
+    .hero-btn-xmas { background: linear-gradient(135deg, #991b1b 0%, #b91c1c 100%); }
+
+    /* Weather Widget */
+    .weather-card {
+      background: rgba(12, 24, 46, 0.9);
+      border: 1.5px solid #334e78;
+      border-radius: 16px;
+      padding: 10px 10px 8px;
+      margin-bottom: 12px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+    }
+    .weather-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .weather-title {
+      font-size: 13px;
+      font-weight: 800;
+      color: #fef08a;
+    }
+    .weather-refresh {
+      background: #1e293b;
+      color: #f8fafc;
+      border: 1px solid #64748b;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      touch-action: manipulation;
+    }
+    .weather-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .weather-city {
+      background: #0f1c34;
+      border: 1px solid #263c63;
+      border-radius: 12px;
+      padding: 7px 6px;
+      min-width: 0;
+    }
+    .weather-city-name {
+      font-size: 11px;
+      font-weight: 800;
+      color: #e2e8f0;
+      text-align: center;
+      margin-bottom: 5px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .weather-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 10px;
+      white-space: nowrap;
+      padding: 3px 4px;
+      border-radius: 6px;
+      background: rgba(30, 41, 59, 0.65);
+      margin-bottom: 3px;
+      color: #f1f5f9;
+      gap: 2px;
+    }
+    .weather-row:last-child { margin-bottom: 0; }
+    .w-lbl { color: #cbd5e1; font-weight: 700; min-width: 34px; }
+    .w-val { font-weight: 700; }
+    .weather-links {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      margin-top: 6px;
+      font-size: 10.5px;
+    }
+    .weather-links a { color: #7dd3fc; text-decoration: underline; }
+
+    /* Main 3 Tabs */
+    .main-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    .tab-btn {
+      background: #132038;
+      color: #cbd5e1;
+      border: 1.5px solid #334e78;
+      border-radius: 12px;
+      padding: 10px 4px;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+      touch-action: manipulation;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .tab-btn.active {
+      background: #a61c2b;
+      color: #fffdf7;
+      border-color: #e5c158;
+      box-shadow: 0 4px 12px rgba(166, 28, 43, 0.45);
+    }
+
+    /* Area Panels */
+    .area-panel { display: none; }
+    .area-panel.active { display: block; }
+
+    .map-card {
+      background: #fffdf7;
+      color: #1e293b;
+      border: 2px solid #c9a646;
+      border-radius: 18px;
+      padding: 10px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
+      margin-bottom: 14px;
+    }
+    .map-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      padding: 0 2px;
+    }
+    .map-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: #0f172a;
+    }
+    .map-hint {
+      font-size: 10.5px;
+      color: #64748b;
+      font-weight: 700;
+    }
+    .map-stage {
+      position: relative;
+      width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1.5px solid #cbd5e1;
+      background: #f1f5f9;
+    }
+    .map-svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      pointer-events: none;
+      user-select: none;
+    }
+    .map-legend {
+      margin-top: 7px;
+      text-align: center;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #475569;
+    }
+
+    /* Compact Non-Overlapping Map Pins */
+    .map-pin {
+      position: absolute;
+      z-index: 25;
+      pointer-events: auto;
+      touch-action: manipulation;
+      transform: translate(-50%, -50%);
+      font-size: 10px;
+      font-weight: 800;
+      padding: 3px 6px;
+      min-height: 24px;
+      border-radius: 999px;
+      white-space: nowrap;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      box-shadow: 0 3px 8px rgba(15, 23, 42, 0.32);
+      border: 1.5px solid #ffffff;
+      color: #ffffff;
+      line-height: 1.1;
+    }
+    @media (min-width: 420px) {
+      .map-pin { font-size: 11px; padding: 3px 8px; }
+    }
+    .map-pin:active { transform: translate(-50%, -50%) scale(0.94); }
+    .pin-xmas { background: #b91c1c; border-color: #fde047; color: #fffdf7; }
+    .pin-disney { background: #154730; border-color: #e5c158; color: #fffdf7; }
+    .pin-jr { background: #1d4ed8; border-color: #bfdbfe; color: #ffffff; }
+    .pin-hankyu { background: #6b1d2f; border-color: #f5d0fe; color: #ffffff; }
+    .pin-bakery { background: #92400e; border-color: #fde68a; color: #fffbeb; }
+    .pin-gold { background: #3b2f0b; border-color: #facc15; color: #fef08a; }
+    .pin-spot { background: #0f4c5c; border-color: #bae6fd; color: #f0f9ff; }
+
+    /* Classic Disney Guide Card (Umeda Only) */
+    .disney-card {
+      background: #fffdf7;
+      border: 2px solid #c9a646;
+      border-radius: 18px;
+      overflow: hidden;
+      margin-bottom: 14px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
+      color: #1e293b;
+    }
+    .disney-head {
+      background: linear-gradient(135deg, #103825 0%, #154730 100%);
+      padding: 12px 14px;
+      color: #fffdf7;
+      border-bottom: 2px solid #c9a646;
+    }
+    .disney-head-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .disney-head-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: #fde68a;
+    }
+    .disney-count {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid #c9a646;
+      border-radius: 999px;
+      padding: 2px 10px;
+      font-size: 12px;
+      font-weight: 800;
+      color: #fffdf7;
+      white-space: nowrap;
+    }
+    .progress-track {
+      height: 8px;
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 8px;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #c9a646 0%, #fde047 100%);
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+    .disney-reset-row {
+      display: flex;
+      justify-content: flex-end;
+    }
+    .reset-btn {
+      background: transparent;
+      color: #d1fae5;
+      border: 1px solid rgba(209, 250, 229, 0.5);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 10.5px;
+      font-weight: 700;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    .disney-subtabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: #f5efe0;
+      border-bottom: 1px solid #e2d5b5;
+    }
+    .disney-subtab {
+      background: transparent;
+      border: none;
+      padding: 10px 6px;
+      font-size: 12px;
+      font-weight: 800;
+      color: #475569;
+      cursor: pointer;
+      border-bottom: 3px solid transparent;
+      touch-action: manipulation;
+    }
+    .disney-subtab.active {
+      background: #fffdf7;
+      color: #154730;
+      border-bottom-color: #154730;
+    }
+    .disney-list {
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .stamp-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      background: #ffffff;
+      border: 1.5px solid #e2d5b5;
+      border-radius: 12px;
+      padding: 9px 10px;
+    }
+    .stamp-row.done {
+      background: #ecfdf5;
+      border-color: #154730;
+    }
+    .stamp-info { min-width: 0; flex: 1; }
+    .stamp-fac { font-size: 12px; font-weight: 800; color: #0f172a; }
+    .stamp-loc { font-size: 11px; color: #475569; }
+    .stamp-btn {
+      border-radius: 999px;
+      padding: 6px 10px;
+      font-size: 11px;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      border: 1.5px solid #154730;
+      background: #ffffff;
+      color: #154730;
+      touch-action: manipulation;
+    }
+    .stamp-btn.done {
+      background: #154730;
+      color: #fde68a;
+      border-color: #c9a646;
+    }
+    .photo-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      background: #ffffff;
+      border: 1.5px solid #e2d5b5;
+      border-radius: 12px;
+      padding: 9px 10px;
+      cursor: pointer;
+      text-align: left;
+      width: 100%;
+      touch-action: manipulation;
+    }
+    .photo-title { font-size: 12px; font-weight: 800; color: #154730; }
+    .photo-sub { font-size: 11px; color: #475569; }
+    .photo-go { font-size: 11px; font-weight: 800; color: #92400e; white-space: nowrap; }
+
+    /* COACH Summary Card (Umeda Only) */
+    .coach-card {
+      width: 100%;
+      text-align: left;
+      background: linear-gradient(135deg, #2d2308 0%, #4a3a10 100%);
+      border: 2px solid #facc15;
+      border-radius: 16px;
+      padding: 12px 14px;
+      color: #fef9c3;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+      touch-action: manipulation;
+    }
+    .coach-title { font-size: 12.5px; font-weight: 800; color: #fde047; }
+    .coach-sub { font-size: 11px; color: #fef3c7; margin-top: 2px; }
+    .coach-arrow { font-size: 12px; font-weight: 800; color: #fde047; white-space: nowrap; }
+
+    /* Footer */
+    .app-footer {
+      text-align: center;
+      padding: 10px 8px 6px;
+      color: #94a3b8;
+      font-size: 10.5px;
+      line-height: 1.6;
+    }
+    .repo-tag {
+      display: inline-block;
+      background: rgba(15, 23, 42, 0.7);
+      border: 1px solid #334155;
+      border-radius: 999px;
+      padding: 2px 10px;
+      font-size: 10px;
+      color: #cbd5e1;
+      margin-bottom: 4px;
+    }
+
+    /* Spot Detail Modal */
+    #spotModal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: rgba(3, 7, 18, 0.82);
+      align-items: flex-end;
+      justify-content: center;
+      padding: 12px;
+    }
+    #spotModal.open { display: flex; }
+    @media (min-width: 520px) {
+      #spotModal { align-items: center; }
+    }
+    .modal-sheet {
+      width: 100%;
+      max-width: 460px;
+      max-height: 88vh;
+      background: #fffdf7;
+      color: #1e293b;
+      border: 2px solid #c9a646;
+      border-radius: 20px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+    }
+    .modal-head {
+      background: linear-gradient(135deg, #0c271d 0%, #0f2942 100%);
+      color: #fffdf7;
+      padding: 12px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2px solid #c9a646;
+    }
+    .modal-title { font-size: 15px; font-weight: 800; color: #fef08a; }
+    .modal-sub { font-size: 11px; color: #cbd5e1; margin-top: 2px; }
+    .modal-close {
+      background: rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 50%;
+      width: 32px;
+      height: 32px;
+      font-size: 16px;
+      font-weight: 800;
+      cursor: pointer;
+      flex-shrink: 0;
+      touch-action: manipulation;
+    }
+    .modal-body {
+      padding: 12px 14px 18px;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      font-size: 12.5px;
+    }
+
+    /* Modal Internal Components */
+    .fee-box {
+      background: #fef3c7;
+      border: 1.5px solid #d97706;
+      border-radius: 10px;
+      padding: 7px 10px;
+      font-size: 12px;
+      font-weight: 800;
+      color: #92400e;
+      margin-bottom: 10px;
+    }
+    .sec-title {
+      font-size: 13px;
+      font-weight: 800;
+      color: #0f172a;
+      margin: 12px 0 8px;
+      padding-left: 8px;
+      border-left: 4px solid #a61c2b;
+    }
+    .sec-title:first-child { margin-top: 0; }
+    .info-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 10px;
+      margin-bottom: 10px;
+      font-size: 12px;
+      color: #334155;
+    }
+    .btn-row {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin: 8px 0 10px;
+    }
+    .action-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 800;
+      text-decoration: none;
+      white-space: nowrap;
+      touch-action: manipulation;
+    }
+    .btn-map { background: #1d4ed8; color: #ffffff; }
+    .btn-web { background: #154730; color: #fef08a; }
+    .btn-photo { background: #b45309; color: #ffffff; }
+    .btn-insta { background: #be185d; color: #ffffff; }
+
+    /* Illustrated Item Card */
+    .item-card {
+      display: flex;
+      gap: 10px;
+      background: #ffffff;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 9px;
+      margin-bottom: 8px;
+      align-items: flex-start;
+    }
+    .item-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .item-main { flex: 1; min-width: 0; }
+    .item-name { font-size: 12.5px; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
+    .item-meta { font-size: 11px; color: #b45309; font-weight: 700; margin-bottom: 2px; }
+    .item-desc { font-size: 11.5px; color: #475569; margin-bottom: 6px; }
+    .mini-btns { display: flex; gap: 5px; flex-wrap: wrap; }
+    .mini-btn {
+      font-size: 10px;
+      font-weight: 800;
+      padding: 4px 8px;
+      border-radius: 999px;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    /* Filter Chips (Umeda Sky) */
+    .filter-row {
+      display: flex;
+      gap: 5px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .filter-chip {
+      background: #f1f5f9;
+      color: #334155;
+      border: 1px solid #cbd5e1;
+      border-radius: 999px;
+      padding: 5px 10px;
+      font-size: 11px;
+      font-weight: 800;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    .filter-chip.active {
+      background: #a61c2b;
+      color: #ffffff;
+      border-color: #a61c2b;
+    }
+
+    /* Illumination 2-Banner Switcher */
+    .illumi-banners {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .illumi-banner {
+      background: #0f1c34;
+      color: #cbd5e1;
+      border: 2px solid #334e78;
+      border-radius: 12px;
+      padding: 9px 6px;
+      font-size: 11.5px;
+      font-weight: 800;
+      cursor: pointer;
+      text-align: center;
+      touch-action: manipulation;
+    }
+    .illumi-banner.active {
+      background: linear-gradient(135deg, #1d4ed8 0%, #0f2942 100%);
+      color: #fef08a;
+      border-color: #facc15;
+    }
+
+    /* Timetable Component */
+    .tt-box {
+      border-radius: 14px;
+      padding: 10px;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+    .tt-jr { background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 100%); }
+    .tt-hankyu { background: linear-gradient(135deg, #4c1120 0%, #781e34 100%); }
+    .tt-subway { background: linear-gradient(135deg, #0f4c5c 0%, #155e75 100%); }
+    .tt-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .tt-toggle { display: flex; gap: 4px; }
+    .tt-mode-btn {
+      background: rgba(255, 255, 255, 0.16);
+      color: #e2e8f0;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 999px;
+      padding: 3px 9px;
+      font-size: 10.5px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .tt-mode-btn.active { background: #fde047; color: #0f172a; border-color: #fde047; }
+    .tt-time-wrap { display: flex; align-items: center; gap: 4px; font-size: 10.5px; }
+    .tt-time-input {
+      background: #ffffff;
+      color: #0f172a;
+      border: none;
+      border-radius: 6px;
+      padding: 2px 5px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .tt-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.14);
+      border-radius: 9px;
+      padding: 7px 9px;
+      margin-bottom: 6px;
+      font-size: 12px;
+      gap: 6px;
+    }
+    .tt-row:last-child { margin-bottom: 0; }
+    .tt-dep { font-size: 14px; font-weight: 800; color: #fef08a; }
+    .tt-rem {
+      background: #fef08a;
+      color: #0f172a;
+      border-radius: 999px;
+      padding: 2px 8px;
+      font-size: 10.5px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .tt-note {
+      background: #fef3c7;
+      border: 1px solid #f59e0b;
+      color: #92400e;
+      border-radius: 10px;
+      padding: 7px 9px;
+      font-size: 11px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    /* Drone Show Highlight & View Spot */
+    .drone-card {
+      background: linear-gradient(135deg, #060a36 0%, #16245e 100%);
+      border: 2px solid #facc15;
+      border-radius: 14px;
+      padding: 12px;
+      text-align: center;
+      margin-bottom: 10px;
+      box-shadow: 0 4px 14px rgba(6, 10, 54, 0.35);
+    }
+    .drone-time {
+      font-size: 16px;
+      font-weight: 800;
+      color: #fef08a;
+      letter-spacing: 0.04em;
+    }
+    .viewspot-wrap {
+      background: #060a36;
+      border: 2px solid #c9a646;
+      border-radius: 14px;
+      overflow: hidden;
+      margin-bottom: 10px;
+      cursor: pointer;
+    }
+    .viewspot-img {
+      display: block;
+      width: 100%;
+      height: auto;
+      pointer-events: none;
+    }
+    .viewspot-tap-bar {
+      background: #0f172a;
+      color: #fef08a;
+      font-size: 11.5px;
+      font-weight: 800;
+      text-align: center;
+      padding: 7px 10px;
+      border-top: 1px solid #334155;
+    }
+
+    /* Lightbox */
+    #viewSpotLightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 1200;
+      background: rgba(3, 7, 18, 0.92);
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+    }
+    #viewSpotLightbox.open { display: flex; }
+    .lightbox-inner {
+      width: 100%;
+      max-width: 820px;
+      max-height: 92vh;
+      background: #060a36;
+      border: 2px solid #c9a646;
+      border-radius: 16px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .lightbox-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 14px;
+      background: #0f172a;
+      color: #fef08a;
+      font-size: 13px;
+      font-weight: 800;
+      border-bottom: 1px solid #334155;
+    }
+    .lightbox-body {
+      padding: 10px;
+      overflow: auto;
+      text-align: center;
+    }
+    .lightbox-img {
+      display: block;
+      width: 100%;
+      max-height: 76vh;
+      object-fit: contain;
+      border-radius: 8px;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body>
+  <!-- Night Sky Background Decorations -->
+  <div class="sky-bg" aria-hidden="true">
+    <div class="moon"></div>
+    <span class="star s1"></span><span class="star s2"></span><span class="star s3"></span>
+    <span class="star s4"></span><span class="star s5"></span><span class="star s6"></span>
+    <span class="snow-flake sf1"></span><span class="snow-flake sf2"></span><span class="snow-flake sf3"></span>
+    <span class="snow-flake sf4"></span><span class="snow-flake sf5"></span><span class="snow-flake sf6"></span>
+    <svg class="bottom-hills" viewBox="0 0 400 110" preserveAspectRatio="none">
+      <path d="M0,78 Q95,46 210,74 T400,66 L400,110 L0,110 Z" fill="#0d1d3a" opacity="0.85"></path>
+      <path d="M0,92 Q130,68 260,92 T400,82 L400,110 L0,110 Z" fill="#172d54" opacity="0.9"></path>
+      <polygon points="34,76 44,50 54,76" fill="#0b2820"></polygon>
+      <polygon points="56,82 64,60 72,82" fill="#0f362b"></polygon>
+      <polygon points="338,74 348,46 358,74" fill="#0b2820"></polygon>
+      <polygon points="362,80 370,58 378,80" fill="#0f362b"></polygon>
+    </svg>
+  </div>
+
+  <div class="app-wrap">
+    <!-- Header Banner -->
+    <header class="hero-banner">
+      <div class="fairy-lights" aria-hidden="true">
+        <span class="bulb b-gold"></span><span class="bulb b-red"></span><span class="bulb b-green"></span>
+        <span class="bulb b-gold"></span><span class="bulb b-blue"></span><span class="bulb b-red"></span><span class="bulb b-gold"></span>
+      </div>
+      <h1 class="hero-title">Christmas Walk Guide</h1>
+      <div class="hero-actions">
+        <button type="button" class="hero-btn hero-btn-disney" data-jump-tab="umeda">✨ Disney Gift of Story</button>
+        <button type="button" class="hero-btn hero-btn-xmas" data-jump-tab="meriken">🎄 クリスマスマーケット</button>
+      </div>
+    </header>
+
+    <!-- Realtime Weather Widget -->
+    <section class="weather-card" aria-label="リアルタイム天気">
+      <div class="weather-head">
+        <div class="weather-title">⛅ リアルタイム天気</div>
+        <button type="button" class="weather-refresh" data-action="refresh-weather">🔄 更新</button>
+      </div>
+      <div class="weather-grid">
+        <div class="weather-city">
+          <div class="weather-city-name">📍 大阪市（梅田）</div>
+          <div id="weather-osaka">
+            <div class="weather-row"><span class="w-lbl">いま</span><span class="w-val">読込中...</span></div>
+            <div class="weather-row"><span class="w-lbl">1時間後</span><span class="w-val">読込中...</span></div>
+            <div class="weather-row"><span class="w-lbl">3時間後</span><span class="w-val">読込中...</span></div>
+          </div>
+        </div>
+        <div class="weather-city">
+          <div class="weather-city-name">📍 神戸市（三宮・港）</div>
+          <div id="weather-kobe">
+            <div class="weather-row"><span class="w-lbl">いま</span><span class="w-val">読込中...</span></div>
+            <div class="weather-row"><span class="w-lbl">1時間後</span><span class="w-val">読込中...</span></div>
+            <div class="weather-row"><span class="w-lbl">3時間後</span><span class="w-val">読込中...</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="weather-links">
+        <a href="https://www.jma.go.jp/bosai/forecast/" target="_blank" rel="noopener noreferrer">気象庁</a>
+        <a href="https://weather.yahoo.co.jp/weather/" target="_blank" rel="noopener noreferrer">Yahoo!天気</a>
+      </div>
+    </section>
+
+    <!-- Main 3 Tabs -->
+    <nav class="main-tabs" aria-label="エリア切替">
+      <button type="button" class="tab-btn active" data-tab="umeda">① 梅田</button>
+      <button type="button" class="tab-btn" data-tab="sannomiya">② 神戸・三宮</button>
+      <button type="button" class="tab-btn" data-tab="meriken">③ メリケン・umie</button>
+    </nav>
+
+    <!-- TAB 1: ① 梅田 -->
+    <section id="panel-umeda" class="area-panel active">
+      <div class="map-card">
+        <div class="map-head">
+          <div class="map-title">🗺️ ① 梅田</div>
+          <div class="map-hint">ピンをタップで詳細表示</div>
+        </div>
+        <div class="map-stage">
+          <svg class="map-svg" viewBox="0 0 400 500" aria-hidden="true">
+            <rect width="400" height="500" fill="#eef4f8"></rect>
+            <!-- Roads & Rails -->
+            <rect x="0" y="425" width="400" height="32" fill="#cbd5e1"></rect>
+            <line x1="0" y1="441" x2="400" y2="441" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"></line>
+            <rect x="305" y="0" width="24" height="440" fill="#e2e8f0"></rect>
+            <rect x="148" y="100" width="24" height="275" rx="10" fill="#bbf7d0"></rect>
+            <text x="160" y="235" text-anchor="middle" font-size="8.5" font-weight="700" fill="#166534" transform="rotate(-90 160 235)">うめきた公園芝生</text>
+
+            <!-- Buildings (Label at top, Pin sits neatly in lower half) -->
+            <rect x="18" y="16" width="140" height="68" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"></rect>
+            <text x="88" y="34" text-anchor="middle" font-size="10" font-weight="800" fill="#991b1b">梅田スカイビル</text>
+
+            <rect x="26" y="114" width="118" height="68" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"></rect>
+            <text x="85" y="131" text-anchor="middle" font-size="9.5" font-weight="800" fill="#14532d">グラングリーン北館</text>
+
+            <rect x="178" y="90" width="114" height="68" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"></rect>
+            <text x="235" y="107" text-anchor="middle" font-size="9.5" font-weight="800" fill="#14532d">グランフロント北館</text>
+
+            <rect x="312" y="96" width="76" height="48" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1"></rect>
+            <text x="350" y="124" text-anchor="middle" font-size="9.5" font-weight="700" fill="#64748b">NU茶屋町</text>
+
+            <rect x="18" y="206" width="124" height="68" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"></rect>
+            <text x="80" y="224" text-anchor="middle" font-size="9.5" font-weight="800" fill="#92400e">COACH大屋根</text>
+
+            <rect x="178" y="214" width="114" height="68" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"></rect>
+            <text x="235" y="231" text-anchor="middle" font-size="9.5" font-weight="800" fill="#14532d">グランフロント南館</text>
+
+            <rect x="312" y="218" width="76" height="66" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1"></rect>
+            <text x="350" y="248" text-anchor="middle" font-size="9" font-weight="700" fill="#64748b">ヨドバシ・</text>
+            <text x="350" y="261" text-anchor="middle" font-size="9" font-weight="700" fill="#64748b">リンクス梅田</text>
+
+            <rect x="26" y="294" width="118" height="68" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"></rect>
+            <text x="85" y="311" text-anchor="middle" font-size="9.5" font-weight="800" fill="#14532d">グラングリーン南館</text>
+
+            <rect x="178" y="314" width="114" height="64" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"></rect>
+            <text x="235" y="331" text-anchor="middle" font-size="9.5" font-weight="800" fill="#0369a1">うめきた広場</text>
+
+            <rect x="18" y="394" width="124" height="66" rx="10" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"></rect>
+            <text x="80" y="411" text-anchor="middle" font-size="9" font-weight="800" fill="#9a3412">エキマルシェ・パン</text>
+
+            <rect x="156" y="414" width="118" height="58" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"></rect>
+            <text x="215" y="431" text-anchor="middle" font-size="9.5" font-weight="800" fill="#1e3a8a">JR大阪駅</text>
+
+            <rect x="288" y="376" width="96" height="68" rx="10" fill="#fce7f3" stroke="#831843" stroke-width="1.5"></rect>
+            <text x="336" y="394" text-anchor="middle" font-size="9.5" font-weight="800" fill="#6b1d2f">阪急大阪梅田駅</text>
+          </svg>
+          <!-- 10 Non-overlapping Pins -->
+          <button type="button" class="map-pin pin-xmas" style="left:22%; top:12%;" data-spot="umeda-sky">🎄 スカイビル</button>
+          <button type="button" class="map-pin pin-disney" style="left:22%; top:32%;" data-spot="umeda-gg-n">🖋️ GG北館</button>
+          <button type="button" class="map-pin pin-disney" style="left:59%; top:27%;" data-spot="umeda-gf-n">🖋️ GF北館</button>
+          <button type="button" class="map-pin pin-gold" style="left:20%; top:50%;" data-spot="umeda-coach">🚕 COACH</button>
+          <button type="button" class="map-pin pin-disney" style="left:59%; top:52%;" data-spot="umeda-gf-s">🖋️ GF南館</button>
+          <button type="button" class="map-pin pin-disney" style="left:22%; top:68%;" data-spot="umeda-gg-s">🖋️ GG南館</button>
+          <button type="button" class="map-pin pin-spot" style="left:59%; top:71%;" data-spot="umeda-plaza">📷 うめきた広場</button>
+          <button type="button" class="map-pin pin-bakery" style="left:20%; top:87%;" data-spot="umeda-bakery">🥐 梅田パン屋(4)</button>
+          <button type="button" class="map-pin pin-jr" style="left:54%; top:90%;" data-spot="umeda-jr">🚃 JR大阪駅</button>
+          <button type="button" class="map-pin pin-hankyu" style="left:84%; top:84%;" data-spot="umeda-hankyu">🚃 阪急梅田</button>
+        </div>
+        <div class="map-legend">※ GG＝グラングリーン大阪 ／ GF＝グランフロント大阪</div>
+      </div>
+
+      <!-- Disney Gift of Story Summary Guide (Umeda Only) -->
+      <div id="disneyGuideCard" class="disney-card">
+        <div class="disney-head">
+          <div class="disney-head-top">
+            <div class="disney-head-title">✨ Disney Gift of Story まとめガイド</div>
+            <div id="stampCounter" class="disney-count">0 / 6</div>
+          </div>
+          <div class="progress-track"><div id="stampProgressBar" class="progress-fill"></div></div>
+          <div class="disney-reset-row">
+            <button type="button" class="reset-btn" data-action="reset-stamps">スタンプ状態をリセット</button>
+          </div>
+        </div>
+        <div class="disney-subtabs">
+          <button type="button" class="disney-subtab active" data-disney-tab="stamps">🖋️ スタンプ台座 (6)</button>
+          <button type="button" class="disney-subtab" data-disney-tab="photos">📷 フォトスポット (11)</button>
+        </div>
+        <div id="disneyListArea" class="disney-list"></div>
+      </div>
+
+      <!-- COACH Summary Card (Umeda Only) -->
+      <button type="button" class="coach-card" data-spot="umeda-coach">
+        <div>
+          <div class="coach-title">✨ COACH HOLIDAY 2026 POP-UP</div>
+          <div class="coach-sub">“A PLACE TO SPARKLE”｜GGサウスパーク大屋根</div>
+        </div>
+        <span class="coach-arrow">詳細 ›</span>
+      </button>
+    </section>
+
+    <!-- TAB 2: ② 神戸・三宮 -->
+    <section id="panel-sannomiya" class="area-panel">
+      <div class="map-card">
+        <div class="map-head">
+          <div class="map-title">🗺️ ② 神戸・三宮</div>
+          <div class="map-hint">ピンをタップで詳細表示</div>
+        </div>
+        <div class="map-stage">
+          <svg class="map-svg" viewBox="0 0 400 380" aria-hidden="true">
+            <rect width="400" height="380" fill="#eef4f8"></rect>
+            <!-- North Rail Corridor & Flower Road -->
+            <rect x="0" y="34" width="400" height="22" fill="#cbd5e1"></rect>
+            <line x1="0" y1="45" x2="400" y2="45" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"></line>
+            <rect x="268" y="56" width="24" height="324" fill="#e2e8f0"></rect>
+            <text x="280" y="250" text-anchor="middle" font-size="8.5" font-weight="700" fill="#64748b" transform="rotate(-90 280 250)">フラワーロード</text>
+            <!-- Dotted Walking Path -->
+            <path d="M200,90 L200,190 L120,280" fill="none" stroke="#d97706" stroke-width="2.5" stroke-dasharray="5 5"></path>
+
+            <!-- Sannomiya Station -->
+            <rect x="115" y="20" width="170" height="68" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"></rect>
+            <text x="200" y="38" text-anchor="middle" font-size="10.5" font-weight="800" fill="#1e3a8a">三宮駅（地下鉄・JR・阪急）</text>
+
+            <!-- Santica -->
+            <rect x="242" y="114" width="132" height="68" rx="10" fill="#ffedd5" stroke="#c2410c" stroke-width="1.5"></rect>
+            <text x="308" y="132" text-anchor="middle" font-size="10" font-weight="800" fill="#9a3412">さんちか・パン屋</text>
+
+            <!-- Sannomiya Center Street -->
+            <rect x="48" y="168" width="196" height="72" rx="10" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.5"></rect>
+            <text x="146" y="186" text-anchor="middle" font-size="10" font-weight="800" fill="#581c87">三宮センター街・クレフィ三宮</text>
+
+            <!-- Nankinmachi -->
+            <rect x="24" y="264" width="188" height="78" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"></rect>
+            <text x="118" y="283" text-anchor="middle" font-size="10.5" font-weight="800" fill="#991b1b">南京町（長安門・食べ歩き）</text>
+
+            <!-- Daimaru / Kyoryuchi Direction Label -->
+            <rect x="234" y="286" width="144" height="54" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1"></rect>
+            <text x="306" y="310" text-anchor="middle" font-size="9.5" font-weight="700" fill="#64748b">大丸神戸店</text>
+            <text x="306" y="325" text-anchor="middle" font-size="9" font-weight="700" fill="#64748b">旧居留地・港方面 ↓</text>
+          </svg>
+          <!-- 4 Non-overlapping Pins -->
+          <button type="button" class="map-pin pin-jr" style="left:50%; top:18%;" data-spot="sannomiya-sta">🚃 三宮駅</button>
+          <button type="button" class="map-pin pin-bakery" style="left:77%; top:41%;" data-spot="sannomiya-bakery">🥐 三宮パン屋(2)</button>
+          <button type="button" class="map-pin pin-spot" style="left:37%; top:56%;" data-spot="sannomiya-center">🛍️ 三宮センター街</button>
+          <button type="button" class="map-pin pin-xmas" style="left:30%; top:82%;" data-spot="sannomiya-nankin">🏮 南京町</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: ③ メリケン・umie -->
+    <section id="panel-meriken" class="area-panel">
+      <div class="map-card">
+        <div class="map-head">
+          <div class="map-title">🗺️ ③ メリケン・umie</div>
+          <div class="map-hint">ピンをタップで詳細表示</div>
+        </div>
+        <div class="map-stage">
+          <svg class="map-svg" viewBox="0 0 400 440" aria-hidden="true">
+            <rect width="400" height="440" fill="#eef4f8"></rect>
+            <!-- Kobe Bay Sea -->
+            <path d="M0,250 Q110,235 190,260 T400,255 L400,440 L0,440 Z" fill="#bae6fd"></path>
+            <path d="M0,360 Q140,340 260,370 T400,360 L400,440 L0,440 Z" fill="#7dd3fc" opacity="0.6"></path>
+
+            <!-- Subway Stations -->
+            <rect x="16" y="14" width="166" height="60" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"></rect>
+            <text x="99" y="31" text-anchor="middle" font-size="9.5" font-weight="800" fill="#1e3a8a">海岸線 ハーバーランド駅</text>
+
+            <rect x="218" y="14" width="166" height="60" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"></rect>
+            <text x="301" y="31" text-anchor="middle" font-size="9.5" font-weight="800" fill="#1e3a8a">旧居留地・大丸前駅</text>
+
+            <!-- Harborland umie -->
+            <rect x="16" y="96" width="144" height="66" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"></rect>
+            <text x="88" y="114" text-anchor="middle" font-size="10" font-weight="800" fill="#0369a1">ハーバーランド umie</text>
+
+            <!-- Illumination Area -->
+            <rect x="228" y="92" width="156" height="66" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"></rect>
+            <text x="306" y="110" text-anchor="middle" font-size="9.5" font-weight="800" fill="#92400e">ウミアカリ＆旧居留地</text>
+
+            <!-- Takahama Quay / umie Xmas -->
+            <rect x="34" y="186" width="150" height="68" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"></rect>
+            <text x="109" y="204" text-anchor="middle" font-size="9.5" font-weight="800" fill="#991b1b">高浜岸壁</text>
+
+            <!-- Port Tower -->
+            <rect x="200" y="176" width="110" height="66" rx="10" fill="#ffe4e6" stroke="#e11d48" stroke-width="1.5"></rect>
+            <text x="255" y="194" text-anchor="middle" font-size="9.5" font-weight="800" fill="#9f1239">神戸ポートタワー</text>
+
+            <!-- Meriken Park Peninsula -->
+            <rect x="210" y="254" width="174" height="148" rx="14" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"></rect>
+            <text x="297" y="272" text-anchor="middle" font-size="10" font-weight="800" fill="#14532d">メリケンパーク</text>
+
+            <!-- Brick Warehouse -->
+            <rect x="16" y="294" width="136" height="68" rx="10" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"></rect>
+            <text x="84" y="312" text-anchor="middle" font-size="9.5" font-weight="800" fill="#7c2d12">神戸煉瓦倉庫</text>
+          </svg>
+          <!-- 9 Non-overlapping Pins -->
+          <button type="button" class="map-pin pin-jr" style="left:25%; top:12%;" data-spot="meriken-harbor-sta">🚃 ハーバーランド駅</button>
+          <button type="button" class="map-pin pin-jr" style="left:75%; top:12%;" data-spot="meriken-kyoryuchi-sta">🚃 旧居留地・大丸前</button>
+          <button type="button" class="map-pin pin-gold" style="left:76%; top:30%;" data-spot="meriken-illumi">✨ イルミネーション</button>
+          <button type="button" class="map-pin pin-spot" style="left:22%; top:32%;" data-spot="meriken-umie">🛍️ ハーバーランドumie</button>
+          <button type="button" class="map-pin pin-xmas" style="left:27%; top:53%;" data-spot="meriken-umie-xmas">🎄 umieクリスマス</button>
+          <button type="button" class="map-pin pin-spot" style="left:64%; top:49%;" data-spot="meriken-tower">🗼 ポートタワー</button>
+          <button type="button" class="map-pin pin-xmas" style="left:74%; top:69%;" data-spot="meriken-xmas">🎄 メリケンクリスマス</button>
+          <button type="button" class="map-pin pin-bakery" style="left:21%; top:77%;" data-spot="meriken-renga">🧱 神戸煉瓦倉庫</button>
+          <button type="button" class="map-pin pin-spot" style="left:69%; top:85%;" data-spot="meriken-bekobe">📸 BE KOBE</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <div class="repo-tag">trip-9x4k7m</div>
+      <div>※ LINE等から開いた場合は右下のメニューからSafari / Chromeで開くと快適です</div>
+    </footer>
+  </div>
+
+  <!-- Spot Detail Modal -->
+  <div id="spotModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <div>
+          <div id="modalTitle" class="modal-title"></div>
+          <div id="modalSub" class="modal-sub"></div>
+        </div>
+        <button type="button" class="modal-close" data-action="close-modal" aria-label="閉じる">✕</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- View Spot Lightbox -->
+  <div id="viewSpotLightbox" role="dialog" aria-modal="true" aria-label="ドローンショー観覧マップ拡大">
+    <div class="lightbox-inner">
+      <div class="lightbox-head">
+        <span>✨ ドローンショー観覧ビュースポット</span>
+        <button type="button" class="modal-close" data-action="close-lightbox" aria-label="閉じる">✕</button>
+      </div>
+      <div id="lightboxBody" class="lightbox-body"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var REPO_NAME = "trip-9x4k7m";
+      var STORAGE_KEY = "shiori_" + REPO_NAME + "_stamps";
+
+      var state = {
+        activeTab: "umeda",
+        disneySubTab: "stamps",
+        skyFilter: "all",
+        illumiTab: "harborland",
+        activeSpot: null,
+        stamps: {},
+        ttMode: (new Date().getDay() === 0 || new Date().getDay() === 6) ? "holiday" : "weekday",
+        ttCustomTime: "",
+        ttTimer: null
+      };
+
+      /* Compact SVG Icon Factory (36x36 viewBox) */
+      function iconSvg(type) {
+        var map = {
+          drink: "<circle cx=\"18\" cy=\"18\" r=\"16\" fill=\"#fee2e2\"/><path d=\"M12 10h12l-2 16H14z\" fill=\"#b91c1c\"/><rect x=\"10\" y=\"8\" width=\"16\" height=\"3\" rx=\"1.5\" fill=\"#fde047\"/>",
+          food: "<circle cx=\"18\" cy=\"18\" r=\"16\" fill=\"#ffedd5\"/><ellipse cx=\"18\" cy=\"21\" rx=\"10\" ry=\"6\" fill=\"#d97706\"/><circle cx=\"15\" cy=\"15\" r=\"3\" fill=\"#ef4444\"/><circle cx=\"21\" cy=\"14\" r=\"3\" fill=\"#16a34a\"/>",
+          sweet: "<circle cx=\"18\" cy=\"18\" r=\"16\" fill=\"#fce7f3\"/><path d=\"M12 24l6-14 6 14z\" fill=\"#f59e0b\"/><circle cx=\"18\" cy=\"13\" r=\"5\" fill=\"#ec4899\"/>",
+          gift: "<circle cx=\"18\" cy=\"18\" r=\"16\" fill=\"#dcfce7\"/><rect x=\"10\" y=\"14\" width=\"16\" height=\"12\" rx=\"2\" fill=\"#15803d\"/><rect x=\"16.5\" y=\"14\" width=\"3\" height=\"12\" fill=\"#fde047\"/><rect x=\"10\" y=\"18.5\" width=\"16\" height=\"3\" fill=\"#fde047\"/>",
+          photo: "<circle cx=\"18\" cy=\"18\" r=\"16\" fill=\"#e0f2fe\"/><rect x=\"9\" y=\"13\" width=\"18\" height=\"12\" rx=\"3\" fill=\"#0369a1\"/><circle cx=\"18\" cy=\"19\" r=\"4\" fill=\"#bae6fd\"/>",
+          illumi: "<circle cx=\"18\" cy=\"18\" r=\"16\" fill=\"#1e293b\"/><polygon points=\"18,6 21,15 30,18 21,21 18,30 15,21 6,18 15,15\" fill=\"#fde047\"/>",
+          bread: "<circle cx=\"18\" cy=\"18\" r=\"16\" fill=\"#fef3c7\"/><ellipse cx=\"18\" cy=\"19\" rx=\"11\" ry=\"7\" fill=\"#b45309\"/><path d=\"M12 16l3 6M18 14l2 8M23 16l2 5\" stroke=\"#fde68a\" stroke-width=\"1.8\"/>",
+          shop: "<circle cx=\"18\" cy=\"18\" r=\"16\" fill=\"#f3e8ff\"/><rect x=\"10\" y=\"14\" width=\"16\" height=\"13\" rx=\"2\" fill=\"#7e22ce\"/><path d=\"M14 14a4 4 0 0 1 8 0\" fill=\"none\" stroke=\"#7e22ce\" stroke-width=\"2\"/>"
+        };
+        return "<svg width=\"36\" height=\"36\" viewBox=\"0 0 36 36\" aria-hidden=\"true\">" + (map[type] || map.food) + "</svg>";
+      }
+
+      /* Storybook Fallback SVG for Drone View Spot */
+      function droneFallbackSvg() {
+        return "<svg viewBox=\"0 0 600 400\" style=\"display:block;width:100%;height:auto;pointer-events:none;\" aria-label=\"ドローンショー観覧マップ\">" +
+          "<rect width=\"600\" height=\"400\" fill=\"#0a1538\"/>" +
+          "<rect x=\"0\" y=\"305\" width=\"600\" height=\"95\" fill=\"#0c3b6e\"/>" +
+          "<polygon points=\"42,210 56,95 68,210\" fill=\"#dc2626\" stroke=\"#fef08a\" stroke-width=\"1.5\"/>" +
+          "<text x=\"56\" y=\"230\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#ffffff\">神戸ポートタワー</text>" +
+          "<polygon points=\"220,120 300,65 380,120\" fill=\"#e2e8f0\"/>" +
+          "<text x=\"300\" y=\"56\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"#ffffff\">神戸海洋博物館</text>" +
+          "<rect x=\"350\" y=\"120\" width=\"210\" height=\"165\" rx=\"14\" fill=\"rgba(250,204,21,0.28)\" stroke=\"#facc15\" stroke-width=\"2\"/>" +
+          "<text x=\"455\" y=\"208\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#fef08a\">ライティングファニチャー</text>" +
+          "<text x=\"455\" y=\"228\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#fde68a\">おすすめ観覧エリア</text>" +
+          "<ellipse cx=\"285\" cy=\"220\" rx=\"58\" ry=\"24\" fill=\"#b91c1c\" stroke=\"#fde047\" stroke-width=\"1.5\"/>" +
+          "<text x=\"285\" y=\"225\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"800\" fill=\"#ffffff\">神戸ブース</text>" +
+          "<text x=\"380\" y=\"296\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"900\" fill=\"#ffffff\">BE KOBE</text>" +
+          "<rect x=\"300\" y=\"322\" width=\"270\" height=\"52\" rx=\"26\" fill=\"#4c1d95\" stroke=\"#fde047\" stroke-width=\"2\"/>" +
+          "<text x=\"435\" y=\"354\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"800\" fill=\"#fef08a\">✨ ドローンショー / 花火 🎆</text>" +
+        "</svg>";
+      }
+
+      /* URL Helpers */
+      function mapUrl(q) {
+        return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
+      }
+      function photoUrl(q) {
+        return "https://www.google.com/search?tbm=isch&q=" + encodeURIComponent(q);
+      }
+      function searchUrl(q) {
+        return "https://www.google.com/search?q=" + encodeURIComponent(q);
+      }
+      function transitUrl(from, to) {
+        return "https://transit.yahoo.co.jp/search/result?from=" + encodeURIComponent(from) + "&to=" + encodeURIComponent(to);
+      }
+
+      /* Data: Disney Stamps (6) & Photo Spots (11) */
+      var DISNEY_STAMPS = [
+        { id: "st-gf-n1", spotId: "umeda-gf-n", fac: "グランフロント大阪 北館", loc: "北館3F 通路（KASHIWA OSAKA付近）" },
+        { id: "st-gf-n2", spotId: "umeda-gf-n", fac: "グランフロント大阪 北館", loc: "北館1F インフォメーション" },
+        { id: "st-gf-s1", spotId: "umeda-gf-s", fac: "グランフロント大阪 南館", loc: "南館3F 中央エスカレーター付近（紀伊國屋書店付近）" },
+        { id: "st-gg-n1", spotId: "umeda-gg-n", fac: "グラングリーン大阪 北館", loc: "北館1F エレベーター2付近" },
+        { id: "st-gg-n2", spotId: "umeda-gg-n", fac: "グラングリーン大阪 北館", loc: "北館2F タリーズコーヒー プライムファイブ横" },
+        { id: "st-gg-s1", spotId: "umeda-gg-s", fac: "グラングリーン大阪 南館", loc: "南館B1 リンクンガーデン内入口付近" }
+      ];
+
+      var PHOTO_SPOTS = [
+        { spotId: "umeda-gf-n", title: "100 Years with Winnie the Pooh", sub: "GF北館6F ウメキタフロア＜くまのプーさん＞" },
+        { spotId: "umeda-gf-n", title: "Winter Forest", sub: "GF北館3F＜くまのプーさん＞" },
+        { spotId: "umeda-gf-n", title: "Evergreen Forest Tree（メインツリー）", sub: "GF北館1F ナレッジプラザ" },
+        { spotId: "umeda-gf-s", title: "Happy Honey", sub: "GF南館1F and wander横＜くまのプーさん＞" },
+        { spotId: "umeda-plaza", title: "テッド・イベール", sub: "うめきた広場 水景" },
+        { spotId: "umeda-gg-n", title: "Toy Tree", sub: "GG北館2F TULLY'S横＜トイ・ストーリー＞" },
+        { spotId: "umeda-gg-s", title: "Frozen Crystal", sub: "GG南館2F Ron Herman横＜アナと雪の女王＞" },
+        { spotId: "umeda-gg-s", title: "Gift for Friends", sub: "GG南館1F CFCL OSAKA横＜ミッキー＆フレンズ＞" },
+        { spotId: "umeda-gg-s", title: "Disney Party with the Magic POP UP", sub: "GG南館1F Theory横イベントスペース" },
+        { spotId: "umeda-coach", title: "COACH ツリー＆イエローキャブ", sub: "GGサウスパーク ロートハートスクエア大屋根" },
+        { spotId: "umeda-sky", title: "星の町のシンボルツリー（約25m）", sub: "梅田スカイビル 1Fワンダースクエア" }
+      ];
+
+      /* Data: Umeda Sky Building Booths (24 slots + Official + Photo) */
+      var SKY_ITEMS = [
+        { cat: "food", icon: "drink", name: "BOOTH A：Jacquart Champagne Terrace", desc: "シャンパン「ジャカール」とムール貝・ガーリックシュリンプ等の洋食小皿料理。", q: "梅田スカイビル Wonder Christmas Marche Jacquart" },
+        { cat: "food", icon: "drink", name: "BOOTH B/C：グリューワイン＆ブルストハウス（公式店）", desc: "自家製グリューワイン、ドイツビール、ソーセージ、ブレッツェル、マンデル（※チケット引換はBOOTH C）。", q: "梅田スカイビル グリューワイン ブルストハウス" },
+        { cat: "food", icon: "food", name: "BOOTH D：Geschenk", desc: "梅田クリスマス限定ラテ、焼きたてフラムクーヘン、あったかスープ。", q: "梅田スカイビル クリスマスマーケット Geschenk" },
+        { cat: "food", icon: "food", name: "BOOTH E：M's KITCHEN", desc: "ターキーとワッフルのお店。ロングワッフルツリー、スモークターキー。", q: "梅田スカイビル クリスマスマーケット M's KITCHEN" },
+        { cat: "food", icon: "sweet", name: "BOOTH F：Churro Potato Lab", desc: "チュロスとポテト研究所。カップ入りチュロス＆ポテトの食べ歩きメニュー。", q: "梅田スカイビル クリスマスマーケット チュロス ポテト" },
+        { cat: "food", icon: "food", name: "BOOTH G：CHEESE MELT HOUSE", desc: "星モチーフのチーズフード、クロワッサン、チーズスープパン、世界のビール。", q: "梅田スカイビル CHEESE MELT HOUSE" },
+        { cat: "food", icon: "food", name: "BOOTH H：MAISEL＆FRIENDS", desc: "マシュマロ付きホットショコラ、北海道チーズカリーブルスト、シュトレン、ホットチェリービール。", q: "梅田スカイビル MAISEL FRIENDS" },
+        { cat: "food", icon: "sweet", name: "BOOTH I：Schick", desc: "約40cmロングチュロス、生チョコホットショコラ、毎日先着100個限定ドーナツ生地プレッツェル。", q: "梅田スカイビル Schick ロングチュロス" },
+        { cat: "food", icon: "food", name: "BOOTH J：Weihanachtsfeier", desc: "ワンハンドフードからシェアメニューまで揃うクリスマス料理。", q: "梅田スカイビル クリスマスマーケット Weihanachtsfeier" },
+        { cat: "food", icon: "drink", name: "BOOTH K：BRITISH PUB HUB", desc: "初登場プレミアムヒュッテ（ウッドデッキ付）。限定「HUB CRAFT」、ホットカクテル、フィッシュ＆チップス。", q: "梅田スカイビル クリスマスマーケット BRITISH PUB HUB" },
+        { cat: "food", icon: "drink", name: "BOOTH L：クラフトビアベース", desc: "大阪・大淀のクラフトビール（限定ビール含む）、オリジナルソーセージ、カリーヴルスト、パスタ。", q: "梅田スカイビル クラフトビアベース" },
+        { cat: "goods", icon: "gift", name: "BOOTH 1：デンメアティーハウス", desc: "ウィーンの紅茶・フルーツティー、限定缶、ティーカップスノードーム、スパイスオーナメント。", q: "デンメアティーハウス 梅田スカイビル" },
+        { cat: "goods", icon: "gift", name: "BOOTH 2：ドイツデザイン・ギフト／ヒューレン・ベルリン", desc: "3D木製クリスマスカード、アートプリント（Zozoville）、食器やサステナブルバッグ。", q: "ヒューレン ベルリン 梅田スカイビル" },
+        { cat: "goods", icon: "gift", name: "BOOTH 3：Happy Christmas", desc: "光るクリスマスツリー、ぬいぐるみ、ぬいぐるみチャームなどの雑貨。", q: "梅田スカイビル Happy Christmas 雑貨" },
+        { cat: "goods", icon: "gift", name: "BOOTH 4：ALPACA Christmas", desc: "本物のアルパカ毛のぬいぐるみ、ペルーの手作りアクセサリー。", q: "ALPACA Christmas 梅田スカイビル" },
+        { cat: "goods", icon: "gift", name: "BOOTH 5：ranbu", desc: "物語を感じる手作り雑貨やアート作品。", q: "ranbu 梅田スカイビル クリスマス" },
+        { cat: "goods", icon: "gift", name: "BOOTH 6：マトリョーシカ", desc: "ロシアの伝統的な手作りマトリョーシカ。", q: "梅田スカイビル マトリョーシカ" },
+        { cat: "goods", icon: "gift", name: "BOOTH 7：キャンドルハウス", desc: "リトアニアの手作り陶器、中国製陶器。", q: "梅田スカイビル キャンドルハウス" },
+        { cat: "goods", icon: "gift", name: "BOOTH 8：KOSelig JAPAN", desc: "福岡発のフレグランスブランド（クリスマス限定の香りなど）。", q: "KOSelig JAPAN 梅田スカイビル" },
+        { cat: "goods", icon: "gift", name: "BOOTH 9：Hiiragi", desc: "クローブやシナモンなどのスパイスで作られたリース・ブーケ・オーナメント。", q: "Hiiragi スパイスリース 梅田スカイビル" },
+        { cat: "goods", icon: "gift", name: "BOOTH 10：クリスマス エンジェル", desc: "ポリマークレイのオーナメントやスノードームなどの手作り雑貨。", q: "クリスマス エンジェル 梅田スカイビル" },
+        { cat: "goods", icon: "gift", name: "BOOTH 11：TEDDY'S BEANS 星の町の焙煎珈琲", desc: "クマのCiel（シエル）がお出迎えするご当地ベアぬいぐるみやホリデー雑貨・ギフト。", q: "TEDDY'S BEANS 梅田スカイビル" },
+        { cat: "goods", icon: "gift", name: "BOOTH 12：THE Ugly Duckling", desc: "物販ヒュッテ（商品詳細は公式ページ・現地案内参照）。", q: "THE Ugly Duckling 梅田スカイビル" },
+        { cat: "photo", icon: "shop", name: "オフィシャルストア（サービスセンター）", desc: "2026限定マグカップ各900円（ミント現地完売・Webセット有）、限定カプセルトイ500円、ポストカード750円、ブランケット2,500円等。", q: "梅田スカイビル クリスマス マグカップ 2026" },
+        { cat: "photo", icon: "illumi", name: "1F無料：星の町のシンボルツリー（約25m）", desc: "約13万球LED（12:00〜23:00）。12月は17:00〜21:30毎時00分・30分に約6分間の音と光のショー上演。", q: "梅田スカイビル 星の町のシンボルツリー" },
+        { cat: "photo", icon: "photo", name: "1F無料：シカのイルミ・休憩所・北欧ヒュッテ群", desc: "2026年新設のシカイルミネーション、中自然の森ソファ休憩所、木製ヒュッテ＆HUBウッドデッキ。", q: "梅田スカイビル ワンダースクエア イルミネーション" },
+        { cat: "photo", icon: "photo", name: "40F有料：空中庭園展望台 STARLIT CHRISTMAS", desc: "9:30〜22:30（12/24・25は23:00迄）。入場料：中学生以上2,000円／小学生以下500円。星明かりフォト・Ciel展示・ルミスカイウォーク。", q: "梅田スカイビル 空中庭園 STARLIT CHRISTMAS" }
+      ];
+
+      /* Data: Nankinmachi Curated 7 Shops ONLY */
+      var NANKIN_SHOPS = [
+        { icon: "sweet", name: "朋榮（ほうえい）", meta: "ぴよまん 500円｜10:00〜18:00／不定休", desc: "現金のみ。かわいいひよこ型のカスタードまん。", q: "朋榮 南京町 ぴよまん" },
+        { icon: "food", name: "老祥記（ろうしょうき）", meta: "豚饅頭(5個)600円・(10個)1,200円｜10:00〜18:30", desc: "2026/11/11新本店で再開。12月無休予定・売切次第終了・現金のみ。", q: "老祥記 南京町 豚饅頭", url: "https://roushouki.com/" },
+        { icon: "sweet", name: "エストローヤル 南京町本店", meta: "パンダシュー 450円｜10:00〜18:30", desc: "本店限定・昼過ぎから数量限定・売切次第終了。電話予約・取置可。", q: "エストローヤル 南京町 パンダシュー", url: "https://estroyal.co.jp/" },
+        { icon: "sweet", name: "天獅堂（てんしどう）", meta: "玉のりハリネズミ 300円｜平日9:00〜18:00・土日〜19:00", desc: "現金のみ。映えるかわいい揚げまんじゅう。", q: "天獅堂 南京町 ハリネズミ" },
+        { icon: "food", name: "長城飯店", meta: "トンポーロー 800円｜11:30〜15:00(水〜14:30)・17:00〜21:00", desc: "現金のみ。事前申告で店内飲食も可。", q: "長城飯店 南京町 トンポーロー" },
+        { icon: "sweet", name: "ミキヤ", meta: "りんごあめ（カット）400円｜平日10:00〜18:00・土日〜19:00", desc: "現金のみ。いちご飴・マスカット飴は500円。", q: "ミキヤ 南京町 りんごあめ" },
+        { icon: "sweet", name: "芋栗パーラー ブリキトタン 神戸本店", meta: "芋ソフトパフェ 850円｜11:00〜18:00／無休", desc: "PayPay・電子マネー可。1階テラス・2階イートインあり。", q: "芋栗パーラー ブリキトタン 神戸本店" }
+      ];
+
+      /* Data: Harborland Illumination (11 spots, NO mystery rally) */
+      var HARBOR_ILLUMI = [
+        { name: "umie センターストリート", meta: "16:00〜24:30", desc: "温かな白い光に包まれた8mのクリスマスツリー（BRIGHT WHITE CHRISTMAS）。", q: "umie センターストリート クリスマスツリー" },
+        { name: "umie モザイク 花の広場", meta: "10:00〜24:30", desc: "華やかな光のアーチとフォトスポット。", q: "umie モザイク 花の広場 イルミネーション" },
+        { name: "umie モザイク 海の広場", meta: "10:00〜24:30", desc: "星の結晶モチーフが輝く海沿いイルミ。", q: "umie モザイク 海の広場 イルミネーション" },
+        { name: "umie モザイク 光の広場", meta: "10:00〜24:30", desc: "ポートタワー方面の夜景と光の装飾。", q: "umie モザイク 光の広場 イルミネーション" },
+        { name: "THE KOBE DINING CRUISE コンチェルト", meta: "日没後〜", desc: "ライトアップされたクルーズ船と神戸港の夜景。", q: "神戸 コンチェルト 夜景 ライトアップ" },
+        { name: "メトロこうべ", meta: "8:00〜22:00｜metro+（中央広場）", desc: "優しいホワイト基調のクリスマス装飾＆ベンチフォトスポット。", q: "メトロこうべ クリスマス イルミネーション" },
+        { name: "ハーバーセンター", meta: "9:00〜22:00｜1F ファミリーマート前", desc: "雪の結晶オーナメントのホワイトツリー＆壁を登るサンタ。", q: "神戸 ハーバーセンター クリスマスツリー" },
+        { name: "デュオこうべ", meta: "8:00〜22:00｜浜の手デュオドーム", desc: "ソリに乗ったサンタと森の動物たちのフォトスポット。", q: "デュオこうべ デュオドーム イルミネーション" },
+        { name: "プロメナ神戸", meta: "17:00〜24:00｜1F ガラスタワー下", desc: "まばゆいホワイトライトのクリスマスツリー。", q: "プロメナ神戸 クリスマス イルミネーション" },
+        { name: "カルメニ", meta: "8:00〜23:00｜1F エントランス", desc: "White Christmasをテーマにした白く輝くツリー。", q: "カルメニ 神戸 クリスマスツリー" },
+        { name: "神戸煉瓦倉庫", meta: "17:00〜22:00｜神戸煉瓦倉庫西広場", desc: "剪定枝を組み合わせた白いツリーと白い跳ね橋ライトアップ。", q: "神戸煉瓦倉庫 イルミネーション 白いツリー" }
+      ];
+
+      /* Data: Meriken Christmas 8 Shops */
+      var MERIKEN_SHOPS = [
+        { icon: "drink", name: "グリューワイン＆ホットドリンクスタンド", desc: "スパイス香る自家製ホットワインやノンアルコールドリンク。", q: "神戸メリケンクリスマス ホットワイン" },
+        { icon: "food", name: "神戸牛＆グルメバーガーキッチンカー", desc: "焼きたてジューシーな神戸グルメバーガー。", q: "神戸メリケンクリスマス 神戸牛 バーガー" },
+        { icon: "food", name: "ドイツソーセージ＆プレッツェル", desc: "本場スタイルのパリッとソーセージと焼きたてパン。", q: "神戸メリケンクリスマス ソーセージ" },
+        { icon: "food", name: "あったかクラムチャウダー＆シチュー", desc: "海辺の夜に嬉しい濃厚スープメニュー。", q: "神戸メリケンクリスマス スープ" },
+        { icon: "sweet", name: "焼きたてチュロス＆ホットチョコ", desc: "食べ歩きにぴったりのサクサクチュロスと濃厚ココア。", q: "神戸メリケンクリスマス チュロス" },
+        { icon: "sweet", name: "神戸スイーツ＆クレープキッチンカー", desc: "クリスマス限定の苺＆生クリームスイーツ。", q: "神戸メリケンクリスマス スイーツ" },
+        { icon: "food", name: "ローストチキン＆フライドポテト", desc: "シェアして楽しめるホリデー定番チキン。", q: "神戸メリケンクリスマス チキン" },
+        { icon: "gift", name: "神戸ブース（地元クラフト＆雑貨）", desc: "神戸ゆかりのクリスマス雑貨や温かい小物。", q: "神戸メリケンクリスマス 神戸ブース" }
+      ];
+
+      /* Timetable Data (Next 3 trains, approximate schedule) */
+      var TIMETABLES = {
+        "umeda-jr": {
+          cls: "tt-jr",
+          line: "JR神戸線 新快速（三ノ宮・姫路方面）",
+          fee: "運賃目安：JR大阪 → 三ノ宮 420円（約21分）",
+          from: "大阪", to: "三ノ宮",
+          weekday: [0, 15, 30, 45],
+          holiday: [0, 15, 30, 45],
+          dest: "姫路・播州赤穂方面"
+        },
+        "umeda-hankyu": {
+          cls: "tt-hankyu",
+          line: "阪急神戸線 特急（神戸三宮・新開地方面）",
+          fee: "運賃目安：大阪梅田 → 神戸三宮 330円（約27分）",
+          from: "大阪梅田", to: "神戸三宮",
+          weekday: [0, 10, 20, 30, 40, 50],
+          holiday: [0, 10, 20, 30, 40, 50],
+          dest: "新開地・神戸三宮行"
+        },
+        "sannomiya-sta": {
+          cls: "tt-subway",
+          line: "神戸市営地下鉄 西神・山手線（新神戸・谷上方面）",
+          fee: "運賃目安：210円〜",
+          from: "三宮", to: "新神戸",
+          weekday: [2, 10, 17, 25, 32, 40, 47, 55],
+          holiday: [4, 12, 20, 28, 36, 44, 52],
+          dest: "新神戸・谷上方面"
+        },
+        "meriken-harbor-sta": {
+          cls: "tt-subway",
+          line: "神戸市営地下鉄 海岸線（三宮・花時計前方面）",
+          fee: "運賃目安：ハーバーランド → 三宮・花時計前 210円（約5分）",
+          from: "ハーバーランド", to: "三宮・花時計前",
+          weekday: [4, 14, 24, 34, 44, 54],
+          holiday: [5, 15, 25, 35, 45, 55],
+          dest: "三宮・花時計前行"
+        },
+        "meriken-kyoryuchi-sta": {
+          cls: "tt-subway",
+          line: "神戸市営地下鉄 海岸線（三宮・花時計前方面）",
+          fee: "運賃目安：旧居留地・大丸前 → 三宮・花時計前 210円（約2分）",
+          from: "旧居留地・大丸前", to: "三宮・花時計前",
+          weekday: [7, 17, 27, 37, 47, 57],
+          holiday: [8, 18, 28, 38, 48, 58],
+          dest: "三宮・花時計前行"
+        }
+      };
+
+      /* Storage Helpers */
+      function loadStamps() {
+        try {
+          var raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) state.stamps = JSON.parse(raw) || {};
+        } catch (e) { state.stamps = {}; }
+      }
+      function saveStamps() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state.stamps));
+        } catch (e) {}
+      }
+
+      /* Render Disney Guide (Umeda) */
+      function renderDisneyGuide() {
+        try {
+          var count = 0;
+          for (var i = 0; i < DISNEY_STAMPS.length; i++) {
+            if (state.stamps[DISNEY_STAMPS[i].id]) count++;
+          }
+          var cntEl = document.getElementById("stampCounter");
+          var barEl = document.getElementById("stampProgressBar");
+          if (cntEl) cntEl.textContent = count + " / " + DISNEY_STAMPS.length;
+          if (barEl) barEl.style.width = Math.round((count / DISNEY_STAMPS.length) * 100) + "%";
+
+          var tabs = document.querySelectorAll("[data-disney-tab]");
+          for (var t = 0; t < tabs.length; t++) {
+            tabs[t].classList.toggle("active", tabs[t].getAttribute("data-disney-tab") === state.disneySubTab);
+          }
+
+          var area = document.getElementById("disneyListArea");
+          if (!area) return;
+          var html = "";
+          if (state.disneySubTab === "stamps") {
+            for (var s = 0; s < DISNEY_STAMPS.length; s++) {
+              var st = DISNEY_STAMPS[s];
+              var done = !!state.stamps[st.id];
+              html += "<div class=\"stamp-row" + (done ? " done" : "") + "\">" +
+                "<div class=\"stamp-info\"><div class=\"stamp-fac\">" + st.fac + "</div><div class=\"stamp-loc\">" + st.loc + "</div></div>" +
+                "<button type=\"button\" class=\"stamp-btn" + (done ? " done" : "") + "\" data-toggle-stamp=\"" + st.id + "\">" + (done ? "GET済 ✓" : "スタンプGET") + "</button>" +
+              "</div>";
+            }
+          } else {
+            for (var p = 0; p < PHOTO_SPOTS.length; p++) {
+              var ph = PHOTO_SPOTS[p];
+              html += "<button type=\"button\" class=\"photo-row\" data-spot=\"" + ph.spotId + "\">" +
+                "<div><div class=\"photo-title\">📷 " + ph.title + "</div><div class=\"photo-sub\">" + ph.sub + "</div></div>" +
+                "<span class=\"photo-go\">詳細 ›</span>" +
+              "</button>";
+            }
+          }
+          area.innerHTML = html;
+        } catch (e) {}
+      }
+
+      /* Build Illustrated Card */
+      function buildCard(item, opts) {
+        var o = opts || {};
+        var url = item.url || searchUrl(item.q || item.name);
+        var btns = "";
+        if (o.showMap !== false) {
+          btns += "<a class=\"mini-btn btn-map\" href=\"" + mapUrl(item.q || item.name) + "\" target=\"_blank\" rel=\"noopener noreferrer\">🗺️ マップ</a>";
+        }
+        btns += "<a class=\"mini-btn btn-web\" href=\"" + url + "\" target=\"_blank\" rel=\"noopener noreferrer\">🌐 公式／詳細</a>" +
+          "<a class=\"mini-btn btn-photo\" href=\"" + photoUrl(item.q || item.name) + "\" target=\"_blank\" rel=\"noopener noreferrer\">📸 写真</a>";
+        return "<div class=\"item-card\">" +
+          "<div class=\"item-icon\">" + iconSvg(item.icon || "food") + "</div>" +
+          "<div class=\"item-main\">" +
+            "<div class=\"item-name\">" + item.name + "</div>" +
+            (item.meta ? "<div class=\"item-meta\">" + item.meta + "</div>" : "") +
+            "<div class=\"item-desc\">" + item.desc + "</div>" +
+            "<div class=\"mini-btns\">" + btns + "</div>" +
+          "</div>" +
+        "</div>";
+      }
+
+      /* Build Timetable HTML */
+      function buildTimetableHtml(spotId) {
+        var cfg = TIMETABLES[spotId];
+        if (!cfg) return "";
+        var now = new Date();
+        if (state.ttCustomTime && /^\d{2}:\d{2}$/.test(state.ttCustomTime)) {
+          var parts = state.ttCustomTime.split(":");
+          now.setHours(parseInt(parts[0], 10), parseInt(parts[1], 10), 0, 0);
+        }
+        var curMin = now.getHours() * 60 + now.getMinutes();
+        var minsArr = state.ttMode === "holiday" ? cfg.holiday : cfg.weekday;
+        var list = [];
+        for (var h = 6; h <= 23; h++) {
+          for (var i = 0; i < minsArr.length; i++) {
+            var total = h * 60 + minsArr[i];
+            if (total >= curMin) {
+              list.push({ h: h, m: minsArr[i], diff: total - curMin });
+              if (list.length >= 3) break;
+            }
+          }
+          if (list.length >= 3) break;
+        }
+
+        var rows = "";
+        if (list.length === 0) {
+          rows = "<div class=\"tt-row\"><span>本日の運転は終了しました</span></div>";
+        } else {
+          for (var r = 0; r < list.length; r++) {
+            var hh = String(list[r].h).padStart(2, "0");
+            var mm = String(list[r].m).padStart(2, "0");
+            var rem = list[r].diff === 0 ? "まもなく発車" : "あと " + list[r].diff + "分";
+            rows += "<div class=\"tt-row\">" +
+              "<div><span class=\"tt-dep\">" + hh + ":" + mm + "</span> <span>" + cfg.dest + "</span></div>" +
+              "<span class=\"tt-rem\">" + rem + "</span>" +
+            "</div>";
+          }
+        }
+
+        return "<div class=\"fee-box\">🎫 " + cfg.fee + "</div>" +
+          "<div class=\"tt-box " + cfg.cls + "\">" +
+            "<div class=\"tt-controls\">" +
+              "<div class=\"tt-toggle\">" +
+                "<button type=\"button\" class=\"tt-mode-btn" + (state.ttMode === "weekday" ? " active" : "") + "\" data-tt-mode=\"weekday\">平日</button>" +
+                "<button type=\"button\" class=\"tt-mode-btn" + (state.ttMode === "holiday" ? " active" : "") + "\" data-tt-mode=\"holiday\">土休日</button>" +
+              "</div>" +
+              "<div class=\"tt-time-wrap\"><span>🕒 テスト:</span><input type=\"time\" id=\"ttTimeInput\" class=\"tt-time-input\" value=\"" + state.ttCustomTime + "\"></div>" +
+            "</div>" +
+            rows +
+          "</div>" +
+          "<div class=\"tt-note\">⚠️ 目安ダイヤです（遅延や最新時刻は駅表示・乗換アプリもご確認ください）</div>" +
+          "<div class=\"btn-row\">" +
+            "<a class=\"action-btn btn-web\" href=\"" + transitUrl(cfg.from, cfg.to) + "\" target=\"_blank\" rel=\"noopener noreferrer\">🚆 リアルタイム乗換検索</a>" +
+            "<a class=\"action-btn btn-map\" href=\"" + mapUrl(cfg.from + "駅") + "\" target=\"_blank\" rel=\"noopener noreferrer\">🗺️ Googleマップ</a>" +
+          "</div>";
+      }
+
+      /* Build Stamp Section Inside Modal */
+      function buildModalStamps(spotId) {
+        var matched = [];
+        for (var i = 0; i < DISNEY_STAMPS.length; i++) {
+          if (DISNEY_STAMPS[i].spotId === spotId) matched.push(DISNEY_STAMPS[i]);
+        }
+        if (!matched.length) return "";
+        var h = "<div class=\"sec-title\">📍 スタンプラリー台座の位置</div>";
+        for (var j = 0; j < matched.length; j++) {
+          var st = matched[j];
+          var done = !!state.stamps[st.id];
+          h += "<div class=\"stamp-row" + (done ? " done" : "") + "\" style=\"margin-bottom:8px;\">" +
+            "<div class=\"stamp-info\"><div class=\"stamp-fac\">" + st.loc + "</div></div>" +
+            "<button type=\"button\" class=\"stamp-btn" + (done ? " done" : "") + "\" data-toggle-stamp=\"" + st.id + "\">" + (done ? "GET済 ✓" : "スタンプGET") + "</button>" +
+          "</div>";
+        }
+        return h;
+      }
+
+      /* Render Spot Modal Content */
+      function getSpotContent(spotId) {
+        if (TIMETABLES[spotId]) {
+          return { title: "🚃 " + TIMETABLES[spotId].from + "駅 時刻表", sub: TIMETABLES[spotId].line, body: buildTimetableHtml(spotId) };
+        }
+
+        if (spotId === "umeda-sky") {
+          var cats = [
+            { id: "all", lbl: "すべて" },
+            { id: "food", lbl: "フード(11)" },
+            { id: "goods", lbl: "雑貨(12)" },
+            { id: "photo", lbl: "フォト・公式" }
+          ];
+          var filterHtml = "<div class=\"filter-row\">";
+          for (var c = 0; c < cats.length; c++) {
+            filterHtml += "<button type=\"button\" class=\"filter-chip" + (state.skyFilter === cats[c].id ? " active" : "") + "\" data-sky-filter=\"" + cats[c].id + "\">" + cats[c].lbl + "</button>";
+          }
+          filterHtml += "</div>";
+          var cards = "";
+          for (var k = 0; k < SKY_ITEMS.length; k++) {
+            if (state.skyFilter === "all" || SKY_ITEMS[k].cat === state.skyFilter) {
+              cards += buildCard(SKY_ITEMS[k], { showMap: false });
+            }
+          }
+          return {
+            title: "🎄 梅田スカイビル",
+            sub: "Wonder Christmas Marche 2026（1Fワンダースクエア）",
+            body: "<div class=\"info-box\">⏰ 12:00〜22:00（L.O. 21:30）※12/18〜25は22:30（L.O. 22:00）迄延長｜1F広場は入場無料。<br>※40F空中庭園展望台は有料（中学生以上2,000円／小学生以下500円）。</div>" +
+              "<div class=\"btn-row\">" +
+                "<a class=\"action-btn btn-map\" href=\"" + mapUrl("梅田スカイビル") + "\" target=\"_blank\" rel=\"noopener noreferrer\">🗺️ Googleマップ</a>" +
+                "<a class=\"action-btn btn-insta\" href=\"https://www.instagram.com/umeda_skybuilding\" target=\"_blank\" rel=\"noopener noreferrer\">📸 公式Instagram</a>" +
+              "</div>" + filterHtml + cards
+          };
+        }
+
+        if (spotId === "umeda-gg-n") {
+          return {
+            title: "🖋️ グラングリーン大阪 北館",
+            sub: "Disneyスタンプ台座(2)＆フォトスポット",
+            body: buildModalStamps(spotId) +
+              "<div class=\"sec-title\">📷 フォトスポット</div>" +
+              buildCard({ icon: "photo", name: "Toy Tree＜トイ・ストーリー＞", meta: "北館2F（TULLY'S COFFEE横）", desc: "おもちゃの世界観あふれるクリスマスツリー。", q: "グラングリーン大阪 北館 Toy Tree" }, { showMap: false }) +
+              "<div class=\"btn-row\"><a class=\"action-btn btn-map\" href=\"" + mapUrl("グラングリーン大阪 北館") + "\" target=\"_blank\" rel=\"noopener noreferrer\">🗺️ Googleマップ</a></div>"
+          };
+        }
+
+        if (spotId === "umeda-gf-n") {
+          return {
+            title: "🖋️ グランフロント大阪 北館",
+            sub: "Disneyスタンプ台座(2)＆フォトスポット(3)",
+            body: buildModalStamps(spotId) +
+              "<div class=\"sec-title\">📷 フォトスポット</div>" +
+              buildCard({ icon: "photo", name: "Evergreen Forest Tree（メインツリー）", meta: "北館1F ナレッジプラザ", desc: "吹き抜け空間にそびえるメインクリスマスツリー。", q: "グランフロント大阪 Evergreen Forest Tree" }, { showMap: false }) +
+              buildCard({ icon: "photo", name: "Winter Forest＜くまのプーさん＞", meta: "北館3F", desc: "冬の森をテーマにしたプーさんの装飾。", q: "グランフロント大阪 Winter Forest プーさん" }, { showMap: false }) +
+              buildCard({ icon: "photo", name: "100 Years with Winnie the Pooh", meta: "北館6F ウメキタフロア", desc: "くまのプーさん100周年記念フォトスポット。", q: "グランフロント大阪 ウメキタフロア プーさん" }, { showMap: false }) +
+              "<div class=\"btn-row\"><a class=\"action-btn btn-map\" href=\"" + mapUrl("グランフロント大阪 北館") + "\" target=\"_blank\" rel=\"noopener noreferrer\">🗺️ Googleマップ</a></div>"
+          };
+        }
+
+        if (spotId === "umeda-gg-s") {
+          return {
+            title: "🖋️ グラングリーン大阪 南館",
+            sub: "Disneyスタンプ台座(1)＆フォトスポット・POP UP",
+            body: buildModalStamps(spotId) +
+              "<div class=\"sec-title\">📷 フォトスポット＆ショップ</div>" +
+              buildCard({ icon: "photo", name: "Frozen Crystal＜アナと雪の女王＞", meta: "南館2F（Ron Herman横）", desc: "氷の結晶が輝くアナ雪フォトスポット。", q: "グラングリーン大阪 Frozen Crystal" }, { showMap: false }) +
+              buildCard({ icon: "photo", name: "Gift for Friends＜ミッキー＆フレンズ＞", meta: "南館1F（CFCL OSAKA横）", desc: "ミッキーたちのホリデーフォトスポット。", q: "グラングリーン大阪 Gift for Friends" }, { showMap: false }) +
+              buildCard({ icon: "shop", name: "Disney Party with the Magic POP UP STORE", meta: "南館1F（Theory横イベントスペース）", desc: "限定グッズが揃う期間限定ポップアップストア。", q: "グラングリーン大阪 Disney POP UP STORE" }, { showMap: false }) +
+              "<div class=\"btn-row\"><a class=\"action-btn btn-map\" href=\"" + mapUrl("グラングリーン大阪 南館") + "\" target=\"_blank\" rel=\"noopener noreferrer\">🗺️ Googleマップ</a></div>"
+          };
+        }
+
+        if (spotId === "umeda-gf-s") {
+          return {
+            title: "🖋️ グランフロント大阪 南館",
+            sub: "Disneyスタンプ台座(1)＆フォトスポット",
+            body: buildModalStamps(spotId) +
+              "<div class=\"sec-title\">📷 フォトスポット</div>" +
+              buildCard({ icon: "photo", name: "Happy Honey＜くまのプーさん＞", meta: "南館1F（and wander横）", desc: "はちみつモチーフのかわいいフォトスポット。", q: "グランフロント大阪 Happy Honey プーさん" }, { showMap: false }) +
+              "<div class=\"btn-row\"><a class=\"action-btn btn-map\" href=\"" + mapUrl("グランフロント大阪 南館") + "\" target=\"_blank\" rel=\"noopener noreferrer\">🗺️ Googleマップ</a></div>"
+          };
+        }
+
+        if (spotId === "umeda-plaza") {
+          return {
+            title: "📷 うめきた広場",
+            sub: "水景フォトスポット",
+            body: buildCard({ icon: "photo", name: "テッド・イベール", meta: "うめきた広場 水景", desc: "水辺に登場する人気アート＆フォトスポット。", q: "うめきた広場 テッド・イベール" }, { showMap: false }) +
+              "<div class=\"btn-row\"><a class=\"action-btn btn-map\" href=\"" + mapUrl("うめきた広場") + "\" target=\"_blank\" rel=\"noopener noreferrer\">🗺️ Googleマップ</a></div>"
+          };
+        }
+
+        if (spotId === "umeda-coach") {
+          return {
+            title: "🚕 COACH HOLIDAY 2026 POP-UP",
+            sub: "“A PLACE TO SPARKLE”｜ロートハートスクエアうめきた大屋根",
+            body: "<div class=\"info-box\">📅 開催期間：2026/12/16〜12/27（11:00〜21:00）<br>ツリー＆イエローキャブのフォトスポット、タビー新作、無料ワークショップ、COACH COFFEE SHOPが登場。</div>" +
+              "<div class=\"btn-row\">" +
+                "<a class=\"action-btn btn-map\" href=\"" + mapUrl("ロートハートスクエアうめきた") + "\" target=\"_blank\" rel=\"noopener noreferrer\">🗺️ Googleマップ</a>" +
+                "<a class=\"action-btn btn-web\" href=\"https://umekita.com/midori/topics/coach_holiday_2026_pop-up_a_place_to_spa/\" target=\"_blank\" rel=\"noopener noreferrer\">🌐 公式ページ</a>" +
+                "<a class=\"action-btn btn-photo\" href=\"" + photoUrl("COACH HOLIDAY 2026 POP-UP うめきた") + "\" target=\"_blank\" rel=\"noopener noreferrer\">📸 写真</a>" +
+              "</div>"
+          };
+        }
+
+        if (spotId === "umeda-bakery") {
+          var ub = [
+            { icon: "bread", name: "fiveran osaka coffee BASE エキマルシェ大阪店", meta: "7:30〜21:00", desc: "朝パン＆コーヒーにぴったりの人気ベーカリー。", q: "fiveran osaka coffee BASE エキマルシェ大阪", url: "https://www.instagram.com/fiveran.osaka.coffee.base" },
+            { icon: "bread", name: "fiveran osaka coffee BASE グランフロント大阪南館B1F店", meta: "10:00〜21:00", desc: "グランフロント南館地下のスタイリッシュな店舗。", q: "fiveran osaka coffee BASE グランフロント大阪南館", url: "https://www.instagram.com/fiveran.osaka.coffee.base" },
+            { icon: "bread", name: "R Baker うめきたグリーンプレイス店", meta: "ベーカリーカフェ", desc: "米粉を使ったもちもちパンが人気。", q: "R Baker うめきたグリーンプレイス", url: "https://r-baker.com/" },
+            { icon: "bread", name: "ケーニヒスクローネ ヒルトンプラザイースト店", meta: "スイーツ＆ベーカリー", desc: "神戸発の人気洋菓子＆焼きたてパン。", q: "ケーニヒスクローネ ヒルトンプラザイースト", url: "https://konigs-krone.co.jp/" }
+          ];
+          var h = "";
+          for (var b = 0; b < ub.length; b++) h += buildCard(ub[b]);
+          return { title: "🥐 梅田パン屋まとめ（4店）", sub: "大阪駅・うめきた周辺", body: h };
+        }
+
+        if (spotId === "sannomiya-bakery") {
+          var sb = [
+            { icon: "bread", name: "BAKERY CAFE C 神戸さんちか店", meta: "さんちか内", desc: "駅直結で立ち寄りやすいベーカリーカフェ。", q: "BAKERY CAFE C 神戸さんちか店", url: "https://www.santica.com/" },
+            { icon: "bread", name: "ジャルディーノ リンシエメ（GIARDINO L'INSIEME）", meta: "三宮エリア", desc: "こだわりのパンと焼き菓子が並ぶお店。", q: "ジャルディーノ リンシエメ 神戸 三宮" }
+          ];
+          return {
+            title: "🥐 三宮パン屋まとめ（2店）",
+            sub: "さんちか・三宮駅周辺",
+            body: buildCard(sb[0]) + buildCard(sb[1]) +
+              "<div class=\"info-box\">🐻 補足：三宮センター街内の「くまポチ邸（ホテルケーニヒスクローネ神戸）」でもスイーツ＆パンを楽しめます。</div>"
+          };
+        }
+
+        if (spotId === "sannomiya-center") {
+          var sc = [
+            { icon: "shop", name: "ディズニーストア 三宮クレフィ店", meta: "クレフィ三宮内", desc: "三宮センター街のすぐそばにあるディズニーストア。", q: "ディズニーストア 三宮クレフィ店", url: "https://www.disney.co.jp/store/storeinfo/204" },
+            { icon: "sweet", name: "くまポチ邸（ホテルケーニヒスクローネ神戸）", meta: "三宮センター街エリア", desc: "くまポチくんの世界観を楽しめる人気カフェ＆ショップ。", q: "くまポチ邸 神戸", url: "https://www.hkk-kobe.jp/mb/shopcafe.php" }
+          ];
+          return { title: "🛍️ 三宮センター街", sub: "ショッピング＆カフェ", body: buildCard(sc[0]) + buildCard(sc[1]) };
+        }
+
+        if (spotId === "sannomiya-nankin") {
+          var nh = "<div class=\"btn-row\">" +
+            "<a class=\"action-btn btn-map\" href=\"" + mapUrl("南京町 神戸") + "\" target=\"_blank\" rel=\"noopener noreferrer\">🗺️ 南京町マップ</a>" +
+            "<a class=\"action-btn btn-web\" href=\"https://www.nankinmachi.or.jp/\" target=\"_blank\" rel=\"noopener noreferrer\">🌐 南京町公式</a>" +
+          "</div><div class=\"sec-title\">🥟 厳選食べ歩きグルメ（7店舗）</div>";
+          for (var n = 0; n < NANKIN_SHOPS.length; n++) nh += buildCard(NANKIN_SHOPS[n]);
+          return { title: "🏮 南京町", sub: "神戸中華街・厳選7店舗", body: nh };
+        }
+
+        if (spotId === "meriken-illumi") {
+          var banners = "<div class=\"illumi-banners\">" +
+            "<button type=\"button\" class=\"illumi-banner" + (state.illumiTab === "harborland" ? " active" : "") + "\" data-illumi-tab=\"harborland\">⚓ ハーバーランド<br>（神戸ウミアカリ）</button>" +
+            "<button type=\"button\" class=\"illumi-banner" + (state.illumiTab === "kyoryuchi" ? " active" : "") + "\" data-illumi-tab=\"kyoryuchi\">🏛️ 旧居留地<br>イルミネーション</button>" +
+          "</div>";
+          var content = "";
+          if (state.illumiTab === "harborland") {
+            content += "<div class=\"info-box\">✨ 神戸ウミアカリ 2026.11.7(Sat)〜12.25(Fri)<br>テーマ：「神戸の記憶を、光の結晶に」</div>" +
+              "<div class=\"btn-row\"><a class=\"action-btn btn-web\" href=\"https://harborland.co.jp/\" target=\"_blank\" rel=\"noopener noreferrer\">🌐 ハーバーランド公式</a></div>";
+            for (var hi = 0; hi < HARBOR_ILLUMI.length; hi++) {
+              content += buildCard({ icon: "illumi", name: HARBOR_ILLUMI[hi].name, meta: HARBOR_ILLUMI[hi].meta, desc: HARBOR_ILLUMI[hi].desc, q: HARBOR_ILLUMI[hi].q, url: "https://harborland.co.jp/" });
+            }
+          } else {
+            content += buildCard({
+              icon: "illumi",
+              name: "旧居留地イルミネーション",
+              meta: "見頃目安：日没〜22:00頃",
+              desc: "シャンパンゴールドに輝く街路樹並木と、歴史的な西洋建築のライトアップが織りなす上品な夜散歩エリア。",
+              q: "神戸 旧居留地 イルミネーション"
+            });
+          }
+          return { title: "✨ イルミネーション", sub: "ハーバーランド＆旧居留地", body: banners + content };
+        }
+
+        if (spotId === "meriken-umie") {
+          return {
+            title: "🛍️ ハーバーランド umie",
+            sub: "ショッピング＆モザイク海沿い散策",
+            body: "<div class=\"info-box\">海沿いの開放的なショッピングモール。モザイクのデッキからは神戸ポートタワーとメリケンパークの夜景が一望できます。</div>" +
+              "<div class=\"btn-row\">" +
+                "<a class=\"action-btn btn-map\" href=\"" + mapUrl("神戸ハーバーランドumie") + "\" target=\"_blank\" rel=\"noopener noreferrer\">🗺️ Googleマップ</a>" +
+                "<a class=\"action-btn btn-web\" href=\"https://umie.jp/\" target=\"_blank\" rel=\"noopener noreferrer\">🌐 公式サイト</a>" +
+              "</div>"
+          };
+        }
+
+        if (spotId === "meriken-umie-xmas") {
+          return {
+            title: "🎄 umieクリスマスマーケット",
+            sub: "高浜岸壁・毎週60店舗以上出店",
+            body: "<div class=\"info-box\">📅 11/27(金)〜12/20(日)の金土日・12/21(月)〜25(金)<br>⏰ 金曜＆12/21〜24：16:00〜21:00 ／ 土日：14:00〜21:00<br>ホットワインやソーセージ、クリスマス雑貨が並ぶ海辺のマーケット。</div>" +
+              "<div class=\"btn-row\">" +
+                "<a class=\"action-btn btn-map\" href=\"" + mapUrl("高浜岸壁 神戸ハーバーランド") + "\" target=\"_blank\" rel=\"noopener noreferrer\">🗺️ Googleマップ</a>" +
+                "<a class=\"action-btn btn-web\" href=\"https://umie.jp/\" target=\"_blank\" rel=\"noopener noreferrer\">🌐 公式サイト</a>" +
+                "<a class=\"action-btn btn-photo\" href=\"" + photoUrl("umie クリスマスマーケット 高浜岸壁") + "\" target=\"_blank\" rel=\"noopener noreferrer\">📸 写真</a>" +
+              "</div>"
+          };
+        }
+
+        if (spotId === "meriken-renga") {
+          return {
+            title: "🧱 神戸煉瓦倉庫",
+            sub: "赤レンガ建築・NAGASAWA・西広場ライトアップ",
+            body: "<div class=\"info-box\">明治時代の赤レンガ倉庫を活かしたおしゃれな空間。文具のNAGASAWAやカフェのほか、西広場では剪定枝の白いツリー＆白い跳ね橋ライトアップ（17:00〜22:00）も楽しめます。</div>" +
+              "<div class=\"btn-row\">" +
+                "<a class=\"action-btn btn-map\" href=\"" + mapUrl("神戸煉瓦倉庫") + "\" target=\"_blank\" rel=\"noopener noreferrer\">🗺️ Googleマップ</a>" +
+                "<a class=\"action-btn btn-web\" href=\"https://kobe-renga.jp/\" target=\"_blank\" rel=\"noopener noreferrer\">🌐 公式サイト</a>" +
+                "<a class=\"action-btn btn-photo\" href=\"" + photoUrl("神戸煉瓦倉庫 夜景") + "\" target=\"_blank\" rel=\"noopener noreferrer\">📸 写真</a>" +
+              "</div>"
+          };
+        }
+
+        if (spotId === "meriken-tower") {
+          return {
+            title: "🗼 神戸ポートタワー",
+            sub: "神戸港のシンボル",
+            body: "<div class=\"fee-box\">🎫 入場料目安：展望フロア 1,000円 ／ 屋上デッキセット 1,200円</div>" +
+              "<div class=\"info-box\">赤く美しい鼓型シルエットのランドマーク。展望フロアや屋上デッキから360度の神戸夜景を楽しめます。</div>" +
+              "<div class=\"btn-row\">" +
+                "<a class=\"action-btn btn-map\" href=\"" + mapUrl("神戸ポートタワー") + "\" target=\"_blank\" rel=\"noopener noreferrer\">🗺️ Googleマップ</a>" +
+                "<a class=\"action-btn btn-web\" href=\"https://www.kobe-port-tower.com/\" target=\"_blank\" rel=\"noopener noreferrer\">🌐 公式サイト</a>" +
+              "</div>"
+          };
+        }
+
+        if (spotId === "meriken-xmas") {
+          var mh = "<div class=\"drone-card\"><div class=\"drone-time\">✨ ドローンショー：18:00〜</div></div>" +
+            "<div class=\"viewspot-wrap\" data-open-lightbox=\"1\">" +
+              "<img id=\"viewspotImg\" class=\"viewspot-img\" src=\"./2761.jpg\" alt=\"ドローンショーの観覧ビュースポット\">" +
+              "<div id=\"viewspotFallback\" style=\"display:none;\">" + droneFallbackSvg() + "</div>" +
+              "<div class=\"viewspot-tap-bar\">🔍 タップで観覧マップを全画面拡大</div>" +
+            "</div>" +
+            "<div class=\"btn-row\">" +
+              "<a class=\"action-btn btn-map\" href=\"" + mapUrl("メリケンパーク") + "\" target=\"_blank\" rel=\"noopener noreferrer\">🗺️ Googleマップ</a>" +
+              "<a class=\"action-btn btn-web\" href=\"https://kobemerikenxmas.com/\" target=\"_blank\" rel=\"noopener noreferrer\">🌐 公式サイト</a>" +
+              "<a class=\"action-btn btn-insta\" href=\"https://www.instagram.com/kobe_meriken_xmas\" target=\"_blank\" rel=\"noopener noreferrer\">📸 公式Instagram</a>" +
+            "</div>" +
+            "<div class=\"sec-title\">🚚 キッチンカー＆神戸ブース（8店舗）</div>";
+          for (var m = 0; m < MERIKEN_SHOPS.length; m++) mh += buildCard(MERIKEN_SHOPS[m], { showMap: false });
+          return { title: "🎄 神戸メリケンクリスマス2026", sub: "メリケンパーク・入場無料", body: mh };
+        }
+
+        if (spotId === "meriken-bekobe") {
+          return {
+            title: "📸 BE KOBE",
+            sub: "メリケンパーク定番フォトモニュメント",
+            body: "<div class=\"info-box\">海と夜景をバックに撮影できる神戸の定番モニュメント。ドローンショーやイルミネーション観覧とあわせて立ち寄れます。</div>" +
+              "<div class=\"btn-row\"><a class=\"action-btn btn-map\" href=\"" + mapUrl("BE KOBE モニュメント メリケンパーク") + "\" target=\"_blank\" rel=\"noopener noreferrer\">🗺️ Googleマップ</a></div>"
+          };
+        }
+
+        return { title: "スポット情報", sub: "", body: "<div class=\"info-box\">情報を読み込めませんでした。</div>" };
+      }
+
+      /* Attach Image Error Fallback Purely via JS */
+      function bindImageFallback(imgId, fbId) {
+        try {
+          var img = document.getElementById(imgId);
+          var fb = document.getElementById(fbId);
+          if (!img || !fb) return;
+          var trigger = function () {
+            img.style.display = "none";
+            fb.style.display = "block";
+          };
+          img.addEventListener("error", trigger);
+          if (img.complete && img.naturalWidth === 0) trigger();
+        } catch (e) {}
+      }
+
+      /* Modal & Lightbox Controls */
+      function openModal(spotId) {
+        try {
+          state.activeSpot = spotId;
+          var data = getSpotContent(spotId);
+          document.getElementById("modalTitle").textContent = data.title;
+          document.getElementById("modalSub").textContent = data.sub;
+          document.getElementById("modalBody").innerHTML = data.body;
+          document.getElementById("spotModal").classList.add("open");
+
+          if (spotId === "meriken-xmas") {
+            bindImageFallback("viewspotImg", "viewspotFallback");
+          }
+
+          if (state.ttTimer) { clearInterval(state.ttTimer); state.ttTimer = null; }
+          if (TIMETABLES[spotId]) {
+            var timeInput = document.getElementById("ttTimeInput");
+            if (timeInput) {
+              timeInput.addEventListener("change", function (ev) {
+                state.ttCustomTime = ev.target.value || "";
+                openModal(spotId);
+              });
+            }
+            state.ttTimer = setInterval(function () {
+              if (state.activeSpot === spotId && document.getElementById("spotModal").classList.contains("open")) {
+                openModal(spotId);
+              }
+            }, 30000);
+          }
+        } catch (e) {}
+      }
+
+      function closeModal() {
+        try {
+          document.getElementById("spotModal").classList.remove("open");
+          state.activeSpot = null;
+          if (state.ttTimer) { clearInterval(state.ttTimer); state.ttTimer = null; }
+        } catch (e) {}
+      }
+
+      function openLightbox() {
+        try {
+          var body = document.getElementById("lightboxBody");
+          body.innerHTML = "<img id=\"lbImg\" class=\"lightbox-img\" src=\"./2761.jpg\" alt=\"ドローンショー観覧ビュースポット（拡大）\">" +
+            "<div id=\"lbFallback\" style=\"display:none;\">" + droneFallbackSvg() + "</div>";
+          document.getElementById("viewSpotLightbox").classList.add("open");
+          bindImageFallback("lbImg", "lbFallback");
+        } catch (e) {}
+      }
+
+      function closeLightbox() {
+        try {
+          document.getElementById("viewSpotLightbox").classList.remove("open");
+        } catch (e) {}
+      }
+
+      /* Tab Switching */
+      function switchTab(tabId) {
+        try {
+          state.activeTab = tabId;
+          var btns = document.querySelectorAll("[data-tab]");
+          for (var i = 0; i < btns.length; i++) {
+            btns[i].classList.toggle("active", btns[i].getAttribute("data-tab") === tabId);
+          }
+          var panels = document.querySelectorAll(".area-panel");
+          for (var j = 0; j < panels.length; j++) {
+            panels[j].classList.toggle("active", panels[j].id === "panel-" + tabId);
+          }
+        } catch (e) {}
+      }
+
+      /* Realtime Weather (Open-Meteo API, wind_speed_unit=ms) */
+      function weatherEmoji(code) {
+        if (code === 0) return "☀️";
+        if (code <= 3) return "⛅";
+        if (code <= 48) return "☁️";
+        if (code <= 67) return "🌧️";
+        if (code <= 77) return "❄️";
+        return "🌦️";
+      }
+
+      function fetchCityWeather(lat, lon, elId) {
+        var el = document.getElementById(elId);
+        if (!el) return;
+        var url = "https://api.open-meteo.com/v1/forecast?latitude=" + lat + "&longitude=" + lon +
+          "&hourly=temperature_2m,precipitation_probability,weather_code,wind_speed_10m&wind_speed_unit=ms&timezone=Asia%2FTokyo&forecast_days=2";
+        fetch(url).then(function (r) { return r.json(); }).then(function (data) {
+          if (!data || !data.hourly || !data.hourly.time) throw new Error("no data");
+          var now = new Date();
+          var nowIso = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" +
+            String(now.getDate()).padStart(2, "0") + "T" + String(now.getHours()).padStart(2, "0") + ":00";
+          var idx = data.hourly.time.indexOf(nowIso);
+          if (idx < 0) idx = 0;
+          var offsets = [{ lbl: "いま", off: 0 }, { lbl: "1時間後", off: 1 }, { lbl: "3時間後", off: 3 }];
+          var html = "";
+          for (var i = 0; i < offsets.length; i++) {
+            var k = idx + offsets[i].off;
+            var temp = Math.round(data.hourly.temperature_2m[k]);
+            var pop = data.hourly.precipitation_probability[k];
+            var wind = Math.round(data.hourly.wind_speed_10m[k]);
+            var emo = weatherEmoji(data.hourly.weather_code[k]);
+            html += "<div class=\"weather-row\">" +
+              "<span class=\"w-lbl\">" + offsets[i].lbl + "</span>" +
+              "<span class=\"w-val\">" + emo + " " + temp + "°C ☔" + pop + "% 🍃" + wind + "m</span>" +
+            "</div>";
+          }
+          el.innerHTML = html;
+        }).catch(function () {
+          el.innerHTML = "<div class=\"weather-row\"><span class=\"w-lbl\">いま</span><span class=\"w-val\">取得失敗</span></div>" +
+            "<div class=\"weather-row\"><span class=\"w-lbl\">1時間後</span><span class=\"w-val\">---</span></div>" +
+            "<div class=\"weather-row\"><span class=\"w-lbl\">3時間後</span><span class=\"w-val\">---</span></div>";
+        });
+      }
+
+      function refreshWeather() {
+        try {
+          fetchCityWeather(34.7025, 135.4959, "weather-osaka");
+          fetchCityWeather(34.6913, 135.1955, "weather-kobe");
+        } catch (e) {}
+      }
+
+      /* 1. REGISTER EVENT DELEGATION FIRST */
+      try {
+        document.addEventListener("click", function (ev) {
+          var target = ev.target;
+          if (!target) return;
+
+          if (target.id === "spotModal") { closeModal(); return; }
+          if (target.id === "viewSpotLightbox") { closeLightbox(); return; }
+
+          var btn = target.closest("[data-tab], [data-jump-tab], [data-spot], [data-disney-tab], [data-toggle-stamp], [data-sky-filter], [data-illumi-tab], [data-tt-mode], [data-open-lightbox], [data-action]");
+          if (!btn) return;
+
+          if (btn.hasAttribute("data-tab")) {
+            switchTab(btn.getAttribute("data-tab"));
+            return;
+          }
+          if (btn.hasAttribute("data-jump-tab")) {
+            var jt = btn.getAttribute("data-jump-tab");
+            switchTab(jt);
+            if (jt === "umeda") {
+              var card = document.getElementById("disneyGuideCard");
+              if (card) card.scrollIntoView({ behavior: "smooth", block: "start" });
+            }
+            return;
+          }
+          if (btn.hasAttribute("data-spot")) {
+            openModal(btn.getAttribute("data-spot"));
+            return;
+          }
+          if (btn.hasAttribute("data-disney-tab")) {
+            state.disneySubTab = btn.getAttribute("data-disney-tab");
+            renderDisneyGuide();
+            return;
+          }
+          if (btn.hasAttribute("data-toggle-stamp")) {
+            var sid = btn.getAttribute("data-toggle-stamp");
+            state.stamps[sid] = !state.stamps[sid];
+            saveStamps();
+            renderDisneyGuide();
+            if (state.activeSpot) openModal(state.activeSpot);
+            return;
+          }
+          if (btn.hasAttribute("data-sky-filter")) {
+            state.skyFilter = btn.getAttribute("data-sky-filter");
+            if (state.activeSpot === "umeda-sky") openModal("umeda-sky");
+            return;
+          }
+          if (btn.hasAttribute("data-illumi-tab")) {
+            state.illumiTab = btn.getAttribute("data-illumi-tab");
+            if (state.activeSpot === "meriken-illumi") openModal("meriken-illumi");
+            return;
+          }
+          if (btn.hasAttribute("data-tt-mode")) {
+            state.ttMode = btn.getAttribute("data-tt-mode");
+            if (state.activeSpot) openModal(state.activeSpot);
+            return;
+          }
+          if (btn.hasAttribute("data-open-lightbox")) {
+            openLightbox();
+            return;
+          }
+          var act = btn.getAttribute("data-action");
+          if (act === "close-modal") { closeModal(); return; }
+          if (act === "close-lightbox") { closeLightbox(); return; }
+          if (act === "refresh-weather") { refreshWeather(); return; }
+          if (act === "reset-stamps") {
+            state.stamps = {};
+            saveStamps();
+            renderDisneyGuide();
+            if (state.activeSpot) openModal(state.activeSpot);
+          }
+        });
+
+        document.addEventListener("keydown", function (ev) {
+          if (ev.key === "Escape") {
+            closeLightbox();
+            closeModal();
+          }
+        });
+      } catch (e) {}
+
+      /* 2. INITIALIZE STATE & UI IN INDEPENDENT TRY-CATCH BLOCKS */
+      try { loadStamps(); } catch (e) {}
+      try { renderDisneyGuide(); } catch (e) {}
+      try { refreshWeather(); } catch (e) {}
+    })();
+  </script>
+</body>
+</html>
+```
